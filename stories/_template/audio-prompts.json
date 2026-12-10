@@ -1,0 +1,148 @@
+{
+  "sfx": [
+    {
+      "id": "whoosh-1",
+      "seconds": 1.5,
+      "influence": 0.6,
+      "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"
+    },
+    {
+      "id": "whoosh-2",
+      "seconds": 1.2,
+      "influence": 0.6,
+      "text": "Fast airy cinematic swoosh with subtle shimmer tail"
+    },
+    {
+      "id": "impact-1",
+      "seconds": 3,
+      "influence": 0.6,
+      "text": "Massive cinematic trailer impact hit with deep sub boom and long reverb tail"
+    },
+    {
+      "id": "impact-2",
+      "seconds": 3,
+      "influence": 0.6,
+      "text": "Orchestral cinematic hit, taiko and low brass stab with deep boom and reverb tail"
+    },
+    {
+      "id": "sub-drop",
+      "seconds": 3,
+      "influence": 0.6,
+      "text": "Deep sub bass drop boom, cinematic, dark"
+    },
+    {
+      "id": "shimmer",
+      "seconds": 3,
+      "influence": 0.5,
+      "text": "Bright warm golden light reveal shimmer, glassy sparkle swell, cinematic"
+    },
+    {
+      "id": "riser",
+      "seconds": 6,
+      "influence": 0.5,
+      "text": "Tense cinematic suspense riser, rising strings and noise building to a peak, ends abruptly"
+    },
+    {
+      "id": "heartbeat",
+      "seconds": 4,
+      "influence": 0.6,
+      "text": "Slow deep cinematic heartbeat thumps, tense"
+    },
+    {
+      "id": "ambience",
+      "seconds": 14,
+      "loop": true,
+      "influence": 0.4,
+      "text": "TODO: room tone for the main location, very subtle, no voices"
+    }
+  ],
+  "music": {
+    "global": [
+      "cinematic orchestral documentary score",
+      "mysterious",
+      "strings",
+      "piano",
+      "high quality film score"
+    ],
+    "negative": [
+      "vocals",
+      "lyrics",
+      "singing",
+      "edm",
+      "drum kit",
+      "comedy"
+    ],
+    "fallbackPrompt": "Instrumental cinematic documentary score: dark mysterious opening, curious pulses, rising tension, a sudden hush, a warm orchestral reveal and a gentle hopeful piano ending.",
+    "sections": [
+      {
+        "name": "Hook",
+        "key": "hook",
+        "styles": [
+          "dark ambient drone",
+          "single low piano notes",
+          "mysterious",
+          "sparse"
+        ]
+      },
+      {
+        "name": "Context",
+        "key": "context",
+        "styles": [
+          "pizzicato strings",
+          "curious",
+          "period feel",
+          "soft pulses"
+        ]
+      },
+      {
+        "name": "Idea",
+        "key": "idea",
+        "styles": [
+          "shimmering high strings",
+          "wonder",
+          "celesta",
+          "slowly building"
+        ]
+      },
+      {
+        "name": "Struggle",
+        "key": "struggle",
+        "styles": [
+          "tension rising",
+          "staccato strings",
+          "low brass swells",
+          "ostinato"
+        ]
+      },
+      {
+        "name": "Breakthrough",
+        "key": "breakthrough",
+        "styles": [
+          "hushed",
+          "suspended strings",
+          "heartbeat pulse",
+          "ends suddenly"
+        ]
+      },
+      {
+        "name": "Reveal",
+        "key": "reveal",
+        "styles": [
+          "triumphant warm orchestral swell",
+          "emotional",
+          "brass and choir pads",
+          "majestic"
+        ]
+      },
+      {
+        "name": "Resolution",
+        "key": "closing",
+        "styles": [
+          "gentle reflective piano and soft strings",
+          "hopeful",
+          "fade out"
+        ]
+      }
+    ]
+  }
+}

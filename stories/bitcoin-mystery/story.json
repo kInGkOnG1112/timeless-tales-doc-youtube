@@ -1,0 +1,147 @@
+{
+  "title": "The Person Who Created Billions... Then Disappeared",
+  "tail": 3.0,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Someone created a digital currency",
+        "that would challenge the financial world.",
+        "Its creator became famous worldwide...",
+        "but nobody knows who they really are.",
+        "And then, they disappeared."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "Back in 2008, the world was facing a major financial crisis.",
+        "Trust in traditional financial institutions was shaken,",
+        "and a mysterious idea began circulating online."
+      ]
+    },
+    {
+      "id": "idea",
+      "phrases": [
+        "A system was proposed that could allow people",
+        "to transfer value over the internet",
+        "without depending on a central bank",
+        "or a single controlling institution."
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "In 2009, the system went live.",
+        "It used cryptography and a shared digital ledger",
+        "to record transactions.",
+        "Instead of relying on one central authority,",
+        "computers across a network helped maintain the system."
+      ]
+    },
+    {
+      "id": "disappearance",
+      "phrases": [
+        "But the creator remained mysterious.",
+        "They communicated through online messages,",
+        "contributed to the early project,",
+        "and eventually stopped communicating.",
+        "Their true identity was never conclusively established."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "The name was Satoshi Nakamoto.",
+        "The creation was Bitcoin.",
+        "To this day, nobody has conclusively proven",
+        "who Satoshi really is.",
+        "It could have been one person...",
+        "or even a group."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "A mysterious creator.",
+        "A revolutionary idea.",
+        "And one question that remains unanswered:",
+        "Who was Satoshi Nakamoto?"
+      ]
+    }
+  ],
+  "highlights": [
+    "currency",
+    "financial",
+    "nobody",
+    "disappeared",
+    "2008",
+    "crisis",
+    "trust",
+    "mysterious",
+    "online",
+    "internet",
+    "bank",
+    "2009",
+    "live",
+    "cryptography",
+    "ledger",
+    "network",
+    "creator",
+    "stopped",
+    "never",
+    "satoshi",
+    "nakamoto",
+    "bitcoin",
+    "group",
+    "revolutionary",
+    "unanswered"
+  ],
+  "cues": {
+    "created": "created",
+    "currency": "currency",
+    "challenge": "challenge",
+    "worldwide": "worldwide",
+    "nobody1": "nobody",
+    "disappeared": "disappeared",
+    "y2008": "2008",
+    "crisis": "crisis",
+    "trust": "trust",
+    "shaken": "shaken",
+    "idea1": {"word": "idea", "afterScene": "mystery"},
+    "online1": {"word": "online", "afterScene": "mystery"},
+    "proposed": "proposed",
+    "transfer": "transfer",
+    "internet": "internet",
+    "bank": "bank",
+    "controlling": "controlling",
+    "y2009": "2009",
+    "live": "live",
+    "cryptography": "cryptography",
+    "ledger": "ledger",
+    "transactions": "transactions",
+    "authority": "authority",
+    "computers": "computers",
+    "network": "network",
+    "mysterious2": {"word": "mysterious", "afterScene": "disappearance"},
+    "messages": "messages",
+    "contributed": "contributed",
+    "stopped": "stopped",
+    "identity": "identity",
+    "established": "established",
+    "satoshi1": {"word": "satoshi", "afterScene": "reveal"},
+    "nakamoto1": {"word": "nakamoto", "afterScene": "reveal"},
+    "bitcoin": "bitcoin",
+    "proven": "proven",
+    "really2": {"word": "really", "afterScene": "reveal"},
+    "person": "person",
+    "group": "group",
+    "mysterious3": {"word": "mysterious", "afterScene": "closing"},
+    "revolutionary": "revolutionary",
+    "question": "question",
+    "unanswered": "unanswered",
+    "who3": {"word": "who", "afterScene": "closing"},
+    "nakamoto3": {"word": "nakamoto", "afterScene": "closing"}
+  }
+}

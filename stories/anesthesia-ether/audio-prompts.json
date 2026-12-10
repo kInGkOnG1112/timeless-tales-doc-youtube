@@ -1,0 +1,45 @@
+{
+  "sfx": [
+    {"id": "heartbeat", "seconds": 4, "influence": 0.6, "text": "Low cinematic heartbeat, slow heavy thumps, deep and muffled, tense"},
+    {"id": "heartbeat-calm", "seconds": 4, "influence": 0.6, "text": "Soft slow calm heartbeat, gentle and muffled, peaceful"},
+    {"id": "drone", "seconds": 12, "loop": true, "influence": 0.5, "text": "Dark low cinematic drone, ominous suspense atmosphere, subtle and deep"},
+    {"id": "theatre-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Old 19th century wooden operating theatre room tone, creaking wooden benches, people shifting quietly, distant footsteps, no speech, no voices"},
+    {"id": "hall-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Old lecture hall with an audience waiting quietly, soft rustling of clothes, creaking wooden seats, gas lamps hissing softly, no speech, no voices"},
+    {"id": "or-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Modern hospital operating room ambience, quiet ventilation hum, soft equipment hum, calm, no voices"},
+    {"id": "footsteps", "seconds": 3, "influence": 0.6, "text": "Slow heavy leather boot footsteps on an old wooden floor, approaching, close"},
+    {"id": "footsteps-fast", "seconds": 2.5, "influence": 0.6, "text": "Several people walking quickly on an old wooden floor, hurried footsteps"},
+    {"id": "instrument-case", "seconds": 2.5, "influence": 0.6, "text": "Old wooden case lid opening, soft metal instruments clinking gently inside, close up"},
+    {"id": "metal-clink", "seconds": 1.2, "influence": 0.6, "text": "Small metal medical instrument set down on a tray, soft clink"},
+    {"id": "glass-clink", "seconds": 1.2, "influence": 0.7, "text": "Glass bottle stopper clink, delicate glass on glass ring"},
+    {"id": "glass-set-down", "seconds": 1.2, "influence": 0.7, "text": "Glass flask set down on a wooden table, short soft knock"},
+    {"id": "vapor-hiss", "seconds": 3, "influence": 0.5, "text": "Soft airy hiss of vapour escaping from a glass vessel, gentle breathy whoosh, mysterious"},
+    {"id": "breath-in", "seconds": 2.5, "influence": 0.5, "text": "Single slow deep inhale through a mouthpiece, soft and airy, close"},
+    {"id": "gaslight", "seconds": 1.5, "influence": 0.6, "text": "Old gas lamp igniting, soft whoomp and gentle hiss"},
+    {"id": "quill", "seconds": 3, "influence": 0.7, "text": "Quill pen scratching on old paper, handwriting, close up"},
+    {"id": "clock-fast", "seconds": 3, "influence": 0.7, "text": "Old mechanical clock ticking very fast, loud ticks accelerating, tense"},
+    {"id": "page-turn", "seconds": 1, "influence": 0.7, "text": "Single old paper notebook page turning"},
+    {"id": "monitor-beep", "seconds": 4, "influence": 0.6, "text": "Modern hospital heart monitor beeping steadily and calmly, soft beeps at a slow regular rate"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with a subtle shimmer tail"},
+    {"id": "light-sweep", "seconds": 2, "influence": 0.6, "text": "Bright airy cinematic light sweep transition, rising shimmer whoosh, clean"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic riser with strings building to a peak, ends abruptly"},
+    {"id": "impact-1", "seconds": 2.5, "influence": 0.6, "text": "Huge deep cinematic impact hit with a warm resonant ring, trailer boom, long tail"},
+    {"id": "impact-2", "seconds": 2, "influence": 0.6, "text": "Deep punchy cinematic boom hit, short tail"},
+    {"id": "sub-drop", "seconds": 2.5, "influence": 0.6, "text": "Deep cinematic sub bass drop, dark braam tail"},
+    {"id": "shimmer", "seconds": 2, "influence": 0.6, "text": "Warm magical shimmer, soft sparkling chime, uplifting"},
+    {"id": "film-flicker", "seconds": 2, "influence": 0.6, "text": "Old film projector starting, soft clicking flicker, vintage"}
+  ],
+  "music": {
+    "global": ["cinematic historical documentary score", "orchestral", "strings", "piano", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm", "comedy", "electric guitar", "drums kit"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["dark suspense", "low strings drone", "sparse", "uneasy", "heartbeat pulse"]},
+      {"name": "Fear", "key": "fear", "styles": ["tense", "urgent ostinato strings", "ticking", "dark", "anxious"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["mysterious", "curious solo piano", "soft celesta", "intrigue", "19th century"]},
+      {"name": "Substance", "key": "substance", "styles": ["mysterious", "hushed strings", "suspense building", "wonder"]},
+      {"name": "Discovery", "key": "discovery", "styles": ["building", "rising strings", "anticipation", "dramatic crescendo"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["powerful cinematic swell", "warm brass and strings", "awe", "emotional"]},
+      {"name": "Impact", "key": "impact", "styles": ["inspiring", "warm emotional orchestral", "hopeful piano", "gentle resolution", "slow fade out"]}
+    ]
+  }
+}

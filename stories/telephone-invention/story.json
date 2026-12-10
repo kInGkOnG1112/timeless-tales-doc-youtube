@@ -1,0 +1,116 @@
+{
+  "title": "The Invention That Made the World Smaller",
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Imagine being able to speak to someone hundreds of miles away...",
+        "without ever seeing them.",
+        "Before this invention, that sounded almost impossible."
+      ]
+    },
+    {
+      "id": "oldworld",
+      "phrases": [
+        "In the 1800s, messages traveled through letters, messengers, and coded signals.",
+        "Communication across long distances could take hours, days, or even weeks."
+      ]
+    },
+    {
+      "id": "idea",
+      "phrases": [
+        "But one inventor believed something extraordinary.",
+        "What if the human voice itself could travel through a wire?"
+      ]
+    },
+    {
+      "id": "struggle",
+      "phrases": [
+        "The idea sounded unrealistic.",
+        "Turning sound into electrical signals was incredibly difficult.",
+        "But after countless experiments, a breakthrough finally happened."
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "Then came a moment that would change history.",
+        "A simple message traveled through a wire...",
+        "and another person heard it from somewhere else."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "The inventor was Alexander Graham Bell.",
+        "And the invention was the telephone.",
+        "In 1876, his famous experiment helped launch a revolution in communication."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "Today, we carry that revolution in our pockets.",
+        "Sometimes, the biggest changes begin with a voice that refuses to stay silent."
+      ]
+    }
+  ],
+  "highlights": [
+    "hundreds",
+    "miles",
+    "impossible",
+    "1800s",
+    "weeks",
+    "extraordinary",
+    "voice",
+    "wire",
+    "breakthrough",
+    "history",
+    "heard",
+    "alexander",
+    "graham",
+    "bell",
+    "telephone",
+    "1876",
+    "revolution",
+    "pockets",
+    "silent"
+  ],
+  "cues": {
+    "hundreds": "hundreds",
+    "impossible": "impossible",
+    "y1800s": "1800s",
+    "weeks": "weeks",
+    "extraordinary": "extraordinary",
+    "voice": {
+      "word": "voice",
+      "afterScene": "idea"
+    },
+    "wire1": {
+      "word": "wire",
+      "afterScene": "idea"
+    },
+    "breakthrough": "breakthrough",
+    "history": {
+      "word": "history",
+      "afterScene": "breakthrough"
+    },
+    "wire2": {
+      "word": "wire",
+      "afterScene": "breakthrough"
+    },
+    "heard": "heard",
+    "alexander": "alexander",
+    "telephone": "telephone",
+    "y1876": "1876",
+    "revolution": {
+      "word": "revolution",
+      "afterScene": "reveal"
+    },
+    "pockets": "pockets",
+    "sometimes": "sometimes",
+    "silent": "silent"
+  },
+  "tail": 1.6,
+  "sceneLead": 0.35
+}

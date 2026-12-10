@@ -1,0 +1,111 @@
+{
+  "title": "The Accident That Saved Millions of Lives",
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "One tiny accident...",
+        "would eventually save millions of lives.",
+        "But at first,",
+        "it looked like a ruined experiment."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "Back in 1928, a scientist returned to his laboratory and noticed something strange.",
+        "One of his experiments had been contaminated."
+      ]
+    },
+    {
+      "id": "discovery",
+      "phrases": [
+        "Growing inside a laboratory dish was a strange mold.",
+        "But something unusual was happening around it.",
+        "The bacteria nearby were disappearing."
+      ]
+    },
+    {
+      "id": "twist",
+      "phrases": [
+        "Most people would have thrown the experiment away.",
+        "But this scientist looked closer.",
+        "He realized the mold was producing something that could stop certain bacteria from growing."
+      ]
+    },
+    {
+      "id": "suspense",
+      "phrases": [
+        "What seemed like a laboratory mistake opened the door to one of the most important medical breakthroughs in history.",
+        "Yet turning that discovery into a usable medicine would take years of further work."
+      ]
+    },
+    {
+      "id": "revelation",
+      "phrases": [
+        "The scientist was Alexander Fleming.",
+        "And the discovery?",
+        "Penicillin.",
+        "A breakthrough that helped transform modern medicine."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "Sometimes, history changes when someone notices what others overlook."
+      ]
+    }
+  ],
+  "highlights": [
+    "accident",
+    "millions",
+    "ruined",
+    "1928",
+    "strange",
+    "contaminated",
+    "mold",
+    "bacteria",
+    "disappearing",
+    "closer",
+    "stop",
+    "mistake",
+    "breakthroughs",
+    "medicine",
+    "years",
+    "alexander",
+    "fleming",
+    "penicillin",
+    "transform",
+    "history",
+    "overlook"
+  ],
+  "cues": {
+    "year": "1928",
+    "contaminated": "contaminated",
+    "mold": "mold",
+    "unusual": "unusual",
+    "disappearing": "disappearing",
+    "thrown": "thrown",
+    "closer": "closer",
+    "realized": "realized",
+    "mistake": "mistake",
+    "yet": "yet",
+    "medicine": {
+      "word": "medicine",
+      "afterScene": "suspense"
+    },
+    "alexander": "alexander",
+    "discoveryQ": {
+      "word": "discovery",
+      "afterScene": "revelation"
+    },
+    "penicillin": "penicillin",
+    "breakthrough": {
+      "word": "breakthrough",
+      "afterScene": "revelation"
+    },
+    "sometimes": "sometimes"
+  },
+  "tail": 1.6,
+  "sceneLead": 0.35
+}

@@ -1,0 +1,140 @@
+{
+  "title": "The Technology That Learned to Think",
+  "tail": 2.6,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Imagine asking a machine a question...",
+        "and getting an answer that sounds like it came from a human.",
+        "It can write, create images, solve problems,",
+        "and even help build software.",
+        "But this technology didn't appear overnight."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "Long before smartphones and chatbots,",
+        "scientists were already asking one impossible question:",
+        "Could machines ever learn to think?"
+      ]
+    },
+    {
+      "id": "beginning",
+      "phrases": [
+        "In the 1950s, researchers began exploring",
+        "whether computers could imitate aspects of human intelligence.",
+        "They wanted machines that could solve problems,",
+        "recognize patterns, and learn."
+      ]
+    },
+    {
+      "id": "struggle",
+      "phrases": [
+        "But progress wasn't easy.",
+        "Computers were limited, data was scarce,",
+        "and early promises proved harder to achieve than expected.",
+        "For decades, the dream faced setbacks."
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "Then computers became more powerful.",
+        "Massive amounts of data became available,",
+        "and a new generation of learning systems",
+        "began transforming what machines could do.",
+        "They were no longer just following simple instructions.",
+        "They were learning patterns from information."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "This technology is called Artificial Intelligence.",
+        "And one of its most remarkable developments is generative AI,",
+        "which can create text, images, audio, and more.",
+        "In 2022, ChatGPT brought this technology",
+        "into the hands of millions of everyday users."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "Today, we're not just using computers to find information.",
+        "We're interacting with systems that can help us create it.",
+        "And this may only be the beginning."
+      ]
+    }
+  ],
+  "highlights": [
+    "machine",
+    "human",
+    "write",
+    "images",
+    "software",
+    "overnight",
+    "impossible",
+    "think",
+    "1950s",
+    "intelligence",
+    "learn",
+    "setbacks",
+    "decades",
+    "powerful",
+    "data",
+    "learning",
+    "patterns",
+    "artificial",
+    "generative",
+    "ai",
+    "2022",
+    "chatgpt",
+    "millions",
+    "create",
+    "beginning"
+  ],
+  "cues": {
+    "question": "question",
+    "human": "human",
+    "write": "write",
+    "images": {"word": "images", "afterScene": "hook"},
+    "problems": {"word": "problems", "afterScene": "hook"},
+    "software": "software",
+    "overnight": "overnight",
+    "smartphones": "smartphones",
+    "chatbots": "chatbots",
+    "impossible": "impossible",
+    "think": {"word": "think", "afterScene": "mystery"},
+    "y1950s": "1950s",
+    "intelligence1": {"word": "intelligence", "afterScene": "beginning"},
+    "problems2": {"word": "problems", "afterScene": "beginning"},
+    "recognize": "recognize",
+    "learn1": {"word": "learn", "afterScene": "beginning"},
+    "easy": "easy",
+    "limited": "limited",
+    "scarce": "scarce",
+    "promises": "promises",
+    "decades": "decades",
+    "setbacks": "setbacks",
+    "powerful": "powerful",
+    "massive": "massive",
+    "generation": "generation",
+    "transforming": "transforming",
+    "instructions": "instructions",
+    "information1": {"word": "information", "afterScene": "breakthrough"},
+    "called": "called",
+    "artificial": "artificial",
+    "generative": "generative",
+    "text": "text",
+    "y2022": "2022",
+    "chatgpt": "chatgpt",
+    "millions": "millions",
+    "today": "today",
+    "interacting": "interacting",
+    "create": {"word": "create", "afterScene": "closing"},
+    "beginning": {"word": "beginning", "afterScene": "closing"}
+  }
+}

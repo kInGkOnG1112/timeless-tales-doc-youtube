@@ -1,0 +1,141 @@
+{
+  "title": "The Discovery That Made Surgery Less Terrifying",
+  "tail": 2.2,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Imagine undergoing surgery",
+        "while fully awake.",
+        "No sleep, no pain relief,",
+        "just you",
+        "and the surgeon."
+      ]
+    },
+    {
+      "id": "fear",
+      "phrases": [
+        "For most of human history,",
+        "this was a terrifying reality.",
+        "Before modern medicine,",
+        "operations were rushed",
+        "because patients couldn't endure the pain for long.",
+        "Surgeons had to work quickly",
+        "while patients faced unimaginable suffering."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "But in the 1800s,",
+        "something extraordinary began to change.",
+        "Scientists and doctors were exploring a strange idea.",
+        "What if a person could temporarily lose consciousness",
+        "during an operation?"
+      ]
+    },
+    {
+      "id": "substance",
+      "phrases": [
+        "One substance attracted attention.",
+        "It could make people unconscious,",
+        "but using it safely during surgery",
+        "was still uncertain."
+      ]
+    },
+    {
+      "id": "discovery",
+      "phrases": [
+        "Then, a public demonstration",
+        "would change medical history.",
+        "In 1846, a patient underwent surgery",
+        "after inhaling a chemical vapor.",
+        "The operation was performed while the patient was unconscious,",
+        "and for the medical world,",
+        "everything was about to change."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "The demonstration took place",
+        "at Massachusetts General Hospital.",
+        "The substance was ether,",
+        "and the event became known as",
+        "the Ether Dome Demonstration,",
+        "a landmark in the history of anesthesia."
+      ]
+    },
+    {
+      "id": "impact",
+      "phrases": [
+        "Today, anesthesia helps make",
+        "countless surgeries possible.",
+        "What once seemed impossible",
+        "became one of medicine's greatest breakthroughs.",
+        "Sometimes, the greatest discoveries",
+        "are the ones that take away our pain."
+      ]
+    }
+  ],
+  "highlights": ["fully", "awake", "surgeon", "terrifying", "rushed", "pain", "quickly", "1800s", "extraordinary", "strange", "consciousness", "substance", "unconscious", "uncertain", "demonstration", "1846", "vapor", "massachusetts", "general", "hospital", "ether", "dome", "landmark", "anesthesia", "countless", "breakthroughs", "discoveries"],
+  "cues": {
+    "imagine": "imagine",
+    "surgery1": "surgery",
+    "fully": "fully",
+    "awake": "awake",
+    "sleep": "sleep",
+    "relief": "relief",
+    "you": "you",
+    "surgeon": "surgeon",
+    "history1": "history",
+    "terrifying": "terrifying",
+    "before": "before",
+    "rushed": "rushed",
+    "endure": "endure",
+    "surgeons": "surgeons",
+    "quickly": "quickly",
+    "suffering": "suffering",
+    "y1800s": "1800s",
+    "extraordinary": "extraordinary",
+    "scientists": "scientists",
+    "strange": "strange",
+    "what1": {"word": "what", "afterScene": "mystery"},
+    "consciousness": "consciousness",
+    "operation1": {"word": "operation", "afterScene": "mystery"},
+    "substance1": "substance",
+    "attention": "attention",
+    "unconscious1": "unconscious",
+    "safely": "safely",
+    "uncertain": "uncertain",
+    "then": "then",
+    "public": "public",
+    "medical1": "medical",
+    "y1846": "1846",
+    "inhaling": "inhaling",
+    "vapor": "vapor",
+    "performed": "performed",
+    "unconscious2": {"word": "unconscious", "afterScene": "discovery"},
+    "world": "world",
+    "everything": "everything",
+    "change3": {"word": "change", "afterScene": "discovery"},
+    "took": "took",
+    "massachusetts": "massachusetts",
+    "hospital": "hospital",
+    "substance2": {"word": "substance", "afterScene": "reveal"},
+    "ether1": "ether",
+    "event": "event",
+    "dome": "dome",
+    "landmark": "landmark",
+    "anesthesia2": {"word": "anesthesia", "afterScene": "reveal"},
+    "today": "today",
+    "countless": "countless",
+    "possible": "possible",
+    "impossible": "impossible",
+    "breakthroughs": "breakthroughs",
+    "sometimes": "sometimes",
+    "discoveries": "discoveries",
+    "pain3": {"word": "pain", "afterScene": "impact"}
+  }
+}

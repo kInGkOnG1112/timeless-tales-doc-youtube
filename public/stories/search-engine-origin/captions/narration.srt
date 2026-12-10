@@ -1,0 +1,119 @@
+1
+00:00:00,180 --> 00:00:02,430
+Every day, billions of people
+
+2
+00:00:02,340 --> 00:00:04,730
+type questions into one search box.
+
+3
+00:00:05,240 --> 00:00:08,269
+But there was a time when finding anything on the internet
+
+4
+00:00:08,440 --> 00:00:11,070
+felt like searching through an endless maze.
+
+5
+00:00:11,860 --> 00:00:15,370
+Back in the 1990s, the web was growing rapidly.
+
+6
+00:00:15,720 --> 00:00:18,330
+But finding useful information was difficult.
+
+7
+00:00:18,880 --> 00:00:20,350
+Search engines existed,
+
+8
+00:00:20,620 --> 00:00:24,110
+yet deciding which websites deserved to appear first
+
+9
+00:00:24,040 --> 00:00:25,430
+was a major challenge.
+
+10
+00:00:26,060 --> 00:00:29,330
+Two university students believed there was a better way.
+
+11
+00:00:29,840 --> 00:00:32,750
+Instead of simply counting words on a webpage,
+
+12
+00:00:33,180 --> 00:00:36,330
+what if a website's importance could also be measured
+
+13
+00:00:36,220 --> 00:00:37,830
+by the links pointing to it?
+
+14
+00:00:38,400 --> 00:00:39,670
+They developed a system
+
+15
+00:00:39,560 --> 00:00:42,590
+that analyzed relationships between websites.
+
+16
+00:00:43,020 --> 00:00:45,810
+It treated links like signals of importance,
+
+17
+00:00:46,100 --> 00:00:49,670
+helping organize the growing ocean of online information.
+
+18
+00:00:50,280 --> 00:00:53,210
+What started as a university research project
+
+19
+00:00:53,120 --> 00:00:54,190
+became a company.
+
+20
+00:00:54,680 --> 00:00:57,710
+From a small operation, it grew into a service
+
+21
+00:00:57,600 --> 00:01:00,950
+that helped people find answers, discover businesses,
+
+22
+00:01:01,200 --> 00:01:05,169
+explore the world, and access information in seconds.
+
+23
+00:01:05,740 --> 00:01:07,430
+The company was Google.
+
+24
+00:01:07,840 --> 00:01:10,770
+Its founders were Larry Page and Sergey Brin.
+
+25
+00:01:11,260 --> 00:01:14,190
+Their search engine, originally known as BackRub,
+
+26
+00:01:14,520 --> 00:01:18,190
+helped transform how the world finds information online.
+
+27
+00:01:18,720 --> 00:01:21,410
+Today, when we want to know almost anything,
+
+28
+00:01:21,740 --> 00:01:23,650
+we know exactly where to go.
+
+29
+00:01:24,340 --> 00:01:26,390
+One search box changed the way
+
+30
+00:01:26,320 --> 00:01:28,410
+humanity explores information.

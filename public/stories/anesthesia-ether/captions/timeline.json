@@ -1,0 +1,1882 @@
+{
+  "mode": "stt",
+  "fps": 30,
+  "voiceoverFile": "voiceover.mp3",
+  "voDuration": 95.55,
+  "duration": 97.75,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 9.41
+    },
+    {
+      "id": "fear",
+      "start": 9.41,
+      "end": 25.83
+    },
+    {
+      "id": "mystery",
+      "start": 25.83,
+      "end": 40.07
+    },
+    {
+      "id": "substance",
+      "start": 40.07,
+      "end": 48.71
+    },
+    {
+      "id": "discovery",
+      "start": 48.71,
+      "end": 67.07
+    },
+    {
+      "id": "reveal",
+      "start": 67.07,
+      "end": 80.59
+    },
+    {
+      "id": "impact",
+      "start": 80.59,
+      "end": 97.75
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Imagine undergoing surgery",
+      "scene": 0,
+      "start": 0.12,
+      "end": 1.98
+    },
+    {
+      "text": "while fully awake.",
+      "scene": 0,
+      "start": 2.1,
+      "end": 3.32
+    },
+    {
+      "text": "No sleep, no pain relief,",
+      "scene": 0,
+      "start": 3.9,
+      "end": 6
+    },
+    {
+      "text": "just you",
+      "scene": 0,
+      "start": 6.66,
+      "end": 7.3
+    },
+    {
+      "text": "and the surgeon.",
+      "scene": 0,
+      "start": 7.92,
+      "end": 8.74
+    },
+    {
+      "text": "For most of human history,",
+      "scene": 1,
+      "start": 9.76,
+      "end": 11.1
+    },
+    {
+      "text": "this was a terrifying reality.",
+      "scene": 1,
+      "start": 11.46,
+      "end": 13.36
+    },
+    {
+      "text": "Before modern medicine,",
+      "scene": 1,
+      "start": 14.08,
+      "end": 15.28
+    },
+    {
+      "text": "operations were rushed",
+      "scene": 1,
+      "start": 15.68,
+      "end": 17
+    },
+    {
+      "text": "because patients couldn't endure the pain for long.",
+      "scene": 1,
+      "start": 17.28,
+      "end": 20.04
+    },
+    {
+      "text": "Surgeons had to work quickly",
+      "scene": 1,
+      "start": 20.7,
+      "end": 22.14
+    },
+    {
+      "text": "while patients faced unimaginable suffering.",
+      "scene": 1,
+      "start": 22.5,
+      "end": 25.3
+    },
+    {
+      "text": "But in the 1800s,",
+      "scene": 2,
+      "start": 26.18,
+      "end": 27.44
+    },
+    {
+      "text": "something extraordinary began to change.",
+      "scene": 2,
+      "start": 27.84,
+      "end": 30.24
+    },
+    {
+      "text": "Scientists and doctors were exploring a strange idea.",
+      "scene": 2,
+      "start": 30.96,
+      "end": 34.38
+    },
+    {
+      "text": "What if a person could temporarily lose consciousness",
+      "scene": 2,
+      "start": 35.2,
+      "end": 38.36
+    },
+    {
+      "text": "during an operation?",
+      "scene": 2,
+      "start": 38.46,
+      "end": 39.5
+    },
+    {
+      "text": "One substance attracted attention.",
+      "scene": 3,
+      "start": 40.42,
+      "end": 42.3
+    },
+    {
+      "text": "It could make people unconscious,",
+      "scene": 3,
+      "start": 42.88,
+      "end": 44.46
+    },
+    {
+      "text": "but using it safely during surgery",
+      "scene": 3,
+      "start": 44.88,
+      "end": 47.02
+    },
+    {
+      "text": "was still uncertain.",
+      "scene": 3,
+      "start": 47.1,
+      "end": 48.26
+    },
+    {
+      "text": "Then, a public demonstration",
+      "scene": 4,
+      "start": 49.06,
+      "end": 51.08
+    },
+    {
+      "text": "would change medical history.",
+      "scene": 4,
+      "start": 51.14,
+      "end": 52.86
+    },
+    {
+      "text": "In 1846, a patient underwent surgery",
+      "scene": 4,
+      "start": 53.56,
+      "end": 56.9
+    },
+    {
+      "text": "after inhaling a chemical vapor.",
+      "scene": 4,
+      "start": 57.06,
+      "end": 58.92
+    },
+    {
+      "text": "The operation was performed while the patient was unconscious,",
+      "scene": 4,
+      "start": 59.56,
+      "end": 62.7
+    },
+    {
+      "text": "and for the medical world,",
+      "scene": 4,
+      "start": 63.28,
+      "end": 64.459
+    },
+    {
+      "text": "everything was about to change.",
+      "scene": 4,
+      "start": 64.98,
+      "end": 66.76
+    },
+    {
+      "text": "The demonstration took place",
+      "scene": 5,
+      "start": 67.42,
+      "end": 68.8
+    },
+    {
+      "text": "at Massachusetts General Hospital.",
+      "scene": 5,
+      "start": 68.84,
+      "end": 70.76
+    },
+    {
+      "text": "The substance was ether,",
+      "scene": 5,
+      "start": 71.36,
+      "end": 73.06
+    },
+    {
+      "text": "and the event became known as",
+      "scene": 5,
+      "start": 73.64,
+      "end": 75.38
+    },
+    {
+      "text": "the Ether Dome Demonstration,",
+      "scene": 5,
+      "start": 75.44,
+      "end": 77.34
+    },
+    {
+      "text": "a landmark in the history of anesthesia.",
+      "scene": 5,
+      "start": 77.84,
+      "end": 80.26
+    },
+    {
+      "text": "Today, anesthesia helps make",
+      "scene": 6,
+      "start": 80.94,
+      "end": 83.1
+    },
+    {
+      "text": "countless surgeries possible.",
+      "scene": 6,
+      "start": 83.2,
+      "end": 84.82
+    },
+    {
+      "text": "What once seemed impossible",
+      "scene": 6,
+      "start": 85.42,
+      "end": 86.98
+    },
+    {
+      "text": "became one of medicine's greatest breakthroughs.",
+      "scene": 6,
+      "start": 87.34,
+      "end": 89.92
+    },
+    {
+      "text": "Sometimes, the greatest discoveries",
+      "scene": 6,
+      "start": 90.56,
+      "end": 92.84
+    },
+    {
+      "text": "are the ones that take away our pain.",
+      "scene": 6,
+      "start": 93.18,
+      "end": 95.38
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagine",
+      "start": 0.12,
+      "end": 0.66,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "undergoing",
+      "start": 0.72,
+      "end": 1.26,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "surgery",
+      "start": 1.46,
+      "end": 1.98,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "while",
+      "start": 2.1,
+      "end": 2.28,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "fully",
+      "start": 2.54,
+      "end": 2.78,
+      "phrase": 1,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "awake.",
+      "start": 2.88,
+      "end": 3.32,
+      "phrase": 1,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "No",
+      "start": 3.9,
+      "end": 4.08,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "sleep,",
+      "start": 4.18,
+      "end": 4.52,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "no",
+      "start": 5.02,
+      "end": 5.16,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "pain",
+      "start": 5.3,
+      "end": 5.54,
+      "phrase": 2,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "relief,",
+      "start": 5.58,
+      "end": 6,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "just",
+      "start": 6.66,
+      "end": 6.94,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "you",
+      "start": 7.04,
+      "end": 7.3,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "and",
+      "start": 7.92,
+      "end": 8.02,
+      "phrase": 4,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 8.06,
+      "end": 8.16,
+      "phrase": 4,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "surgeon.",
+      "start": 8.26,
+      "end": 8.74,
+      "phrase": 4,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "For",
+      "start": 9.76,
+      "end": 9.86,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "most",
+      "start": 9.94,
+      "end": 10.18,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 10.22,
+      "end": 10.3,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "human",
+      "start": 10.36,
+      "end": 10.62,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "history,",
+      "start": 10.68,
+      "end": 11.1,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "this",
+      "start": 11.46,
+      "end": 11.62,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 11.68,
+      "end": 11.78,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 11.84,
+      "end": 12,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "terrifying",
+      "start": 12.1,
+      "end": 12.76,
+      "phrase": 6,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "reality.",
+      "start": 12.82,
+      "end": 13.36,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "Before",
+      "start": 14.08,
+      "end": 14.42,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "modern",
+      "start": 14.5,
+      "end": 14.8,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "medicine,",
+      "start": 14.86,
+      "end": 15.28,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "operations",
+      "start": 15.68,
+      "end": 16.28,
+      "phrase": 8,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "were",
+      "start": 16.32,
+      "end": 16.52,
+      "phrase": 8,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "rushed",
+      "start": 16.6,
+      "end": 17,
+      "phrase": 8,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "because",
+      "start": 17.28,
+      "end": 17.54,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "patients",
+      "start": 17.62,
+      "end": 18,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "couldn't",
+      "start": 18.14,
+      "end": 18.4,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "endure",
+      "start": 18.44,
+      "end": 18.82,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 18.88,
+      "end": 18.98,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "pain",
+      "start": 19.06,
+      "end": 19.4,
+      "phrase": 9,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "for",
+      "start": 19.46,
+      "end": 19.58,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "long.",
+      "start": 19.64,
+      "end": 20.04,
+      "phrase": 9,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "Surgeons",
+      "start": 20.7,
+      "end": 21.1,
+      "phrase": 10,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "had",
+      "start": 21.16,
+      "end": 21.26,
+      "phrase": 10,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 21.3,
+      "end": 21.38,
+      "phrase": 10,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "work",
+      "start": 21.44,
+      "end": 21.64,
+      "phrase": 10,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "quickly",
+      "start": 21.72,
+      "end": 22.14,
+      "phrase": 10,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "while",
+      "start": 22.5,
+      "end": 22.7,
+      "phrase": 11,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "patients",
+      "start": 22.78,
+      "end": 23.2,
+      "phrase": 11,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "faced",
+      "start": 23.32,
+      "end": 23.7,
+      "phrase": 11,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "unimaginable",
+      "start": 23.8,
+      "end": 24.68,
+      "phrase": 11,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "suffering.",
+      "start": 24.82,
+      "end": 25.3,
+      "phrase": 11,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "But",
+      "start": 26.18,
+      "end": 26.26,
+      "phrase": 12,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "in",
+      "start": 26.3,
+      "end": 26.36,
+      "phrase": 12,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 26.4,
+      "end": 26.48,
+      "phrase": 12,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "1800s,",
+      "start": 26.54,
+      "end": 27.44,
+      "phrase": 12,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "something",
+      "start": 27.84,
+      "end": 28.14,
+      "phrase": 13,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "extraordinary",
+      "start": 28.2,
+      "end": 29.16,
+      "phrase": 13,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "began",
+      "start": 29.2,
+      "end": 29.5,
+      "phrase": 13,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 29.54,
+      "end": 29.64,
+      "phrase": 13,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "change.",
+      "start": 29.72,
+      "end": 30.24,
+      "phrase": 13,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "Scientists",
+      "start": 30.96,
+      "end": 31.62,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "and",
+      "start": 31.64,
+      "end": 31.74,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "doctors",
+      "start": 31.82,
+      "end": 32.299,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "were",
+      "start": 32.34,
+      "end": 32.439,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "exploring",
+      "start": 32.479,
+      "end": 33.04,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 33.1,
+      "end": 33.18,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "strange",
+      "start": 33.34,
+      "end": 33.78,
+      "phrase": 14,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "idea.",
+      "start": 33.9,
+      "end": 34.38,
+      "phrase": 14,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "What",
+      "start": 35.2,
+      "end": 35.3,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "if",
+      "start": 35.34,
+      "end": 35.44,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 35.48,
+      "end": 35.58,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "person",
+      "start": 35.64,
+      "end": 36,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "could",
+      "start": 36.08,
+      "end": 36.3,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "temporarily",
+      "start": 36.38,
+      "end": 37.1,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "lose",
+      "start": 37.26,
+      "end": 37.56,
+      "phrase": 15,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "consciousness",
+      "start": 37.7,
+      "end": 38.36,
+      "phrase": 15,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "during",
+      "start": 38.46,
+      "end": 38.7,
+      "phrase": 16,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "an",
+      "start": 38.72,
+      "end": 38.8,
+      "phrase": 16,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "operation?",
+      "start": 38.86,
+      "end": 39.5,
+      "phrase": 16,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "One",
+      "start": 40.42,
+      "end": 40.58,
+      "phrase": 17,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "substance",
+      "start": 40.74,
+      "end": 41.22,
+      "phrase": 17,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "attracted",
+      "start": 41.28,
+      "end": 41.72,
+      "phrase": 17,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "attention.",
+      "start": 41.78,
+      "end": 42.3,
+      "phrase": 17,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "It",
+      "start": 42.88,
+      "end": 42.96,
+      "phrase": 18,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "could",
+      "start": 43,
+      "end": 43.14,
+      "phrase": 18,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "make",
+      "start": 43.2,
+      "end": 43.38,
+      "phrase": 18,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "people",
+      "start": 43.44,
+      "end": 43.7,
+      "phrase": 18,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "unconscious,",
+      "start": 43.76,
+      "end": 44.46,
+      "phrase": 18,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "but",
+      "start": 44.88,
+      "end": 45.02,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "using",
+      "start": 45.14,
+      "end": 45.38,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "it",
+      "start": 45.42,
+      "end": 45.56,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "safely",
+      "start": 45.66,
+      "end": 46.08,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "during",
+      "start": 46.16,
+      "end": 46.46,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "surgery",
+      "start": 46.54,
+      "end": 47.02,
+      "phrase": 19,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 47.1,
+      "end": 47.24,
+      "phrase": 20,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "still",
+      "start": 47.36,
+      "end": 47.58,
+      "phrase": 20,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "uncertain.",
+      "start": 47.64,
+      "end": 48.26,
+      "phrase": 20,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "Then,",
+      "start": 49.06,
+      "end": 49.34,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 49.74,
+      "end": 49.76,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "public",
+      "start": 49.92,
+      "end": 50.22,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "demonstration",
+      "start": 50.3,
+      "end": 51.08,
+      "phrase": 21,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "would",
+      "start": 51.14,
+      "end": 51.32,
+      "phrase": 22,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "change",
+      "start": 51.42,
+      "end": 51.84,
+      "phrase": 22,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "medical",
+      "start": 51.98,
+      "end": 52.3,
+      "phrase": 22,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "history.",
+      "start": 52.4,
+      "end": 52.86,
+      "phrase": 22,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "In",
+      "start": 53.56,
+      "end": 53.7,
+      "phrase": 23,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "1846,",
+      "start": 53.76,
+      "end": 54.92,
+      "phrase": 23,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "a",
+      "start": 55.3,
+      "end": 55.32,
+      "phrase": 23,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "patient",
+      "start": 55.44,
+      "end": 55.8,
+      "phrase": 23,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "underwent",
+      "start": 55.9,
+      "end": 56.32,
+      "phrase": 23,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "surgery",
+      "start": 56.42,
+      "end": 56.9,
+      "phrase": 23,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "after",
+      "start": 57.06,
+      "end": 57.26,
+      "phrase": 24,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "inhaling",
+      "start": 57.3,
+      "end": 57.8,
+      "phrase": 24,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 57.86,
+      "end": 57.96,
+      "phrase": 24,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "chemical",
+      "start": 58.02,
+      "end": 58.4,
+      "phrase": 24,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "vapor.",
+      "start": 58.54,
+      "end": 58.92,
+      "phrase": 24,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "The",
+      "start": 59.56,
+      "end": 59.64,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "operation",
+      "start": 59.7,
+      "end": 60.24,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 60.28,
+      "end": 60.42,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "performed",
+      "start": 60.46,
+      "end": 61.04,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "while",
+      "start": 61.08,
+      "end": 61.22,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 61.24,
+      "end": 61.36,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "patient",
+      "start": 61.4,
+      "end": 61.78,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 61.82,
+      "end": 61.94,
+      "phrase": 25,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "unconscious,",
+      "start": 62,
+      "end": 62.7,
+      "phrase": 25,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "and",
+      "start": 63.28,
+      "end": 63.38,
+      "phrase": 26,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "for",
+      "start": 63.42,
+      "end": 63.5,
+      "phrase": 26,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 63.54,
+      "end": 63.62,
+      "phrase": 26,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "medical",
+      "start": 63.68,
+      "end": 64.019,
+      "phrase": 26,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "world,",
+      "start": 64.12,
+      "end": 64.459,
+      "phrase": 26,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "everything",
+      "start": 64.98,
+      "end": 65.5,
+      "phrase": 27,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 65.54,
+      "end": 65.64,
+      "phrase": 27,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "about",
+      "start": 65.7,
+      "end": 65.98,
+      "phrase": 27,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 66.02,
+      "end": 66.14,
+      "phrase": 27,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "change.",
+      "start": 66.22,
+      "end": 66.76,
+      "phrase": 27,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "The",
+      "start": 67.42,
+      "end": 67.5,
+      "phrase": 28,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "demonstration",
+      "start": 67.54,
+      "end": 68.26,
+      "phrase": 28,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "took",
+      "start": 68.3,
+      "end": 68.48,
+      "phrase": 28,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "place",
+      "start": 68.52,
+      "end": 68.8,
+      "phrase": 28,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "at",
+      "start": 68.84,
+      "end": 68.98,
+      "phrase": 29,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Massachusetts",
+      "start": 69.06,
+      "end": 69.78,
+      "phrase": 29,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "General",
+      "start": 69.9,
+      "end": 70.18,
+      "phrase": 29,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Hospital.",
+      "start": 70.26,
+      "end": 70.76,
+      "phrase": 29,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "The",
+      "start": 71.36,
+      "end": 71.46,
+      "phrase": 30,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "substance",
+      "start": 71.54,
+      "end": 72.08,
+      "phrase": 30,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "was",
+      "start": 72.38,
+      "end": 72.62,
+      "phrase": 30,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "ether,",
+      "start": 72.72,
+      "end": 73.06,
+      "phrase": 30,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "and",
+      "start": 73.64,
+      "end": 73.72,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 73.76,
+      "end": 73.82,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "event",
+      "start": 73.88,
+      "end": 74.2,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "became",
+      "start": 74.24,
+      "end": 74.58,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "known",
+      "start": 74.62,
+      "end": 74.94,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "as",
+      "start": 75.28,
+      "end": 75.38,
+      "phrase": 31,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 75.44,
+      "end": 75.62,
+      "phrase": 32,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Ether",
+      "start": 75.72,
+      "end": 75.98,
+      "phrase": 32,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Dome",
+      "start": 76.14,
+      "end": 76.44,
+      "phrase": 32,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Demonstration,",
+      "start": 76.54,
+      "end": 77.34,
+      "phrase": 32,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "a",
+      "start": 77.84,
+      "end": 77.88,
+      "phrase": 33,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "landmark",
+      "start": 78.06,
+      "end": 78.7,
+      "phrase": 33,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "in",
+      "start": 78.74,
+      "end": 78.8,
+      "phrase": 33,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 78.84,
+      "end": 78.92,
+      "phrase": 33,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "history",
+      "start": 79,
+      "end": 79.38,
+      "phrase": 33,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 79.42,
+      "end": 79.5,
+      "phrase": 33,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "anesthesia.",
+      "start": 79.56,
+      "end": 80.26,
+      "phrase": 33,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Today,",
+      "start": 80.94,
+      "end": 81.38,
+      "phrase": 34,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "anesthesia",
+      "start": 81.84,
+      "end": 82.46,
+      "phrase": 34,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "helps",
+      "start": 82.54,
+      "end": 82.82,
+      "phrase": 34,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "make",
+      "start": 82.86,
+      "end": 83.1,
+      "phrase": 34,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "countless",
+      "start": 83.2,
+      "end": 83.66,
+      "phrase": 35,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "surgeries",
+      "start": 83.74,
+      "end": 84.24,
+      "phrase": 35,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "possible.",
+      "start": 84.34,
+      "end": 84.82,
+      "phrase": 35,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "What",
+      "start": 85.42,
+      "end": 85.58,
+      "phrase": 36,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "once",
+      "start": 85.68,
+      "end": 85.88,
+      "phrase": 36,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "seemed",
+      "start": 85.96,
+      "end": 86.2,
+      "phrase": 36,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "impossible",
+      "start": 86.26,
+      "end": 86.98,
+      "phrase": 36,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "became",
+      "start": 87.34,
+      "end": 87.66,
+      "phrase": 37,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "one",
+      "start": 87.72,
+      "end": 87.8,
+      "phrase": 37,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 87.84,
+      "end": 87.94,
+      "phrase": 37,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "medicine's",
+      "start": 88,
+      "end": 88.48,
+      "phrase": 37,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "greatest",
+      "start": 88.66,
+      "end": 89.12,
+      "phrase": 37,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "breakthroughs.",
+      "start": 89.22,
+      "end": 89.92,
+      "phrase": 37,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "Sometimes,",
+      "start": 90.56,
+      "end": 91.14,
+      "phrase": 38,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 91.48,
+      "end": 91.62,
+      "phrase": 38,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "greatest",
+      "start": 91.68,
+      "end": 92.08,
+      "phrase": 38,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "discoveries",
+      "start": 92.12,
+      "end": 92.84,
+      "phrase": 38,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "are",
+      "start": 93.18,
+      "end": 93.26,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 93.3,
+      "end": 93.4,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "ones",
+      "start": 93.5,
+      "end": 93.76,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 93.8,
+      "end": 93.98,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "take",
+      "start": 94.06,
+      "end": 94.26,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "away",
+      "start": 94.34,
+      "end": 94.62,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "our",
+      "start": 94.68,
+      "end": 94.86,
+      "phrase": 39,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "pain.",
+      "start": 94.96,
+      "end": 95.38,
+      "phrase": 39,
+      "scene": 6,
+      "hl": true
+    }
+  ],
+  "cues": {
+    "imagine": 0.12,
+    "surgery1": 1.46,
+    "fully": 2.54,
+    "awake": 2.88,
+    "sleep": 4.18,
+    "relief": 5.58,
+    "you": 7.04,
+    "surgeon": 8.26,
+    "history1": 10.68,
+    "terrifying": 12.1,
+    "before": 14.08,
+    "rushed": 16.6,
+    "endure": 18.44,
+    "surgeons": 20.7,
+    "quickly": 21.72,
+    "suffering": 24.82,
+    "y1800s": 26.54,
+    "extraordinary": 28.2,
+    "scientists": 30.96,
+    "strange": 33.34,
+    "what1": 35.2,
+    "consciousness": 37.7,
+    "operation1": 38.86,
+    "substance1": 40.74,
+    "attention": 41.78,
+    "unconscious1": 43.76,
+    "safely": 45.66,
+    "uncertain": 47.64,
+    "then": 49.06,
+    "public": 49.92,
+    "medical1": 51.98,
+    "y1846": 53.76,
+    "inhaling": 57.3,
+    "vapor": 58.54,
+    "performed": 60.46,
+    "unconscious2": 62,
+    "world": 64.12,
+    "everything": 64.98,
+    "change3": 51.42,
+    "took": 68.3,
+    "massachusetts": 69.06,
+    "hospital": 70.26,
+    "substance2": 71.54,
+    "ether1": 72.72,
+    "event": 73.88,
+    "dome": 76.14,
+    "landmark": 78.06,
+    "anesthesia2": 79.56,
+    "today": 80.94,
+    "countless": 83.2,
+    "possible": 84.34,
+    "impossible": 86.26,
+    "breakthroughs": 89.22,
+    "sometimes": 90.56,
+    "discoveries": 92.12,
+    "pain3": 94.96
+  }
+}

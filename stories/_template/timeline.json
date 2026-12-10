@@ -1,0 +1,146 @@
+{
+  "mode": "placeholder",
+  "fps": 30,
+  "voDuration": 21.0,
+  "duration": 21.0,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 3.0
+    },
+    {
+      "id": "context",
+      "start": 3.0,
+      "end": 6.0
+    },
+    {
+      "id": "idea",
+      "start": 6.0,
+      "end": 9.0
+    },
+    {
+      "id": "struggle",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "id": "breakthrough",
+      "start": 12.0,
+      "end": 15.0
+    },
+    {
+      "id": "reveal",
+      "start": 15.0,
+      "end": 18.0
+    },
+    {
+      "id": "closing",
+      "start": 18.0,
+      "end": 21.0
+    }
+  ],
+  "phrases": [
+    {
+      "text": "TODO",
+      "scene": 0,
+      "start": 0.4,
+      "end": 2.6
+    },
+    {
+      "text": "TODO",
+      "scene": 1,
+      "start": 3.4,
+      "end": 5.6
+    },
+    {
+      "text": "TODO",
+      "scene": 2,
+      "start": 6.4,
+      "end": 8.6
+    },
+    {
+      "text": "TODO",
+      "scene": 3,
+      "start": 9.4,
+      "end": 11.6
+    },
+    {
+      "text": "TODO",
+      "scene": 4,
+      "start": 12.4,
+      "end": 14.6
+    },
+    {
+      "text": "TODO",
+      "scene": 5,
+      "start": 15.4,
+      "end": 17.6
+    },
+    {
+      "text": "TODO",
+      "scene": 6,
+      "start": 18.4,
+      "end": 20.6
+    }
+  ],
+  "words": [
+    {
+      "text": "TODO",
+      "start": 0.4,
+      "end": 2.6,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 3.4,
+      "end": 5.6,
+      "phrase": 1,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 6.4,
+      "end": 8.6,
+      "phrase": 2,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 9.4,
+      "end": 11.6,
+      "phrase": 3,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 12.4,
+      "end": 14.6,
+      "phrase": 4,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 15.4,
+      "end": 17.6,
+      "phrase": 5,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "TODO",
+      "start": 18.4,
+      "end": 20.6,
+      "phrase": 6,
+      "scene": 6,
+      "hl": false
+    }
+  ],
+  "cues": {}
+}

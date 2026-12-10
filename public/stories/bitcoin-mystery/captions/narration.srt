@@ -1,0 +1,127 @@
+1
+00:00:00,180 --> 00:00:02,450
+Someone created a digital currency
+
+2
+00:00:02,380 --> 00:00:04,630
+that would challenge the financial world.
+
+3
+00:00:05,080 --> 00:00:07,790
+Its creator became famous worldwide...
+
+4
+00:00:08,220 --> 00:00:10,670
+but nobody knows who they really are.
+
+5
+00:00:11,160 --> 00:00:13,270
+And then, they disappeared.
+
+6
+00:00:14,180 --> 00:00:18,690
+Back in 2008, the world was facing a major financial crisis.
+
+7
+00:00:19,180 --> 00:00:22,510
+Trust in traditional financial institutions was shaken,
+
+8
+00:00:22,880 --> 00:00:26,310
+and a mysterious idea began circulating online.
+
+9
+00:00:26,860 --> 00:00:29,550
+A system was proposed that could allow people
+
+10
+00:00:29,460 --> 00:00:31,790
+to transfer value over the internet
+
+11
+00:00:32,020 --> 00:00:34,230
+without depending on a central bank
+
+12
+00:00:34,140 --> 00:00:36,330
+or a single controlling institution.
+
+13
+00:00:36,960 --> 00:00:39,890
+In 2009, the system went live.
+
+14
+00:00:40,380 --> 00:00:43,590
+It used cryptography and a shared digital ledger
+
+15
+00:00:43,500 --> 00:00:45,070
+to record transactions.
+
+16
+00:00:45,560 --> 00:00:48,150
+Instead of relying on one central authority,
+
+17
+00:00:48,500 --> 00:00:51,770
+computers across a network helped maintain the system.
+
+18
+00:00:52,320 --> 00:00:54,850
+But the creator remained mysterious.
+
+19
+00:00:55,340 --> 00:00:57,670
+They communicated through online messages,
+
+20
+00:00:57,840 --> 00:00:59,670
+contributed to the early project,
+
+21
+00:00:59,980 --> 00:01:02,390
+and eventually stopped communicating.
+
+22
+00:01:02,940 --> 00:01:06,330
+Their true identity was never conclusively established.
+
+23
+00:01:06,840 --> 00:01:09,310
+The name was Satoshi Nakamoto.
+
+24
+00:01:09,720 --> 00:01:11,990
+The creation was Bitcoin.
+
+25
+00:01:12,620 --> 00:01:15,830
+To this day, nobody has conclusively proven
+
+26
+00:01:15,760 --> 00:01:17,570
+who Satoshi really is.
+
+27
+00:01:18,060 --> 00:01:19,850
+It could have been one person...
+
+28
+00:01:19,780 --> 00:01:20,770
+or even a group.
+
+29
+00:01:21,280 --> 00:01:22,830
+A mysterious creator.
+
+30
+00:01:23,180 --> 00:01:24,890
+A revolutionary idea.
+
+31
+00:01:25,420 --> 00:01:27,950
+And one question that remains unanswered:
+
+32
+00:01:28,440 --> 00:01:30,630
+Who was Satoshi Nakamoto?

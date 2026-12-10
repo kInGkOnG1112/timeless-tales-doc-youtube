@@ -1,0 +1,96 @@
+{
+  "sfx": [
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "impact-1", "seconds": 3, "influence": 0.6, "text": "Massive cinematic trailer impact hit with deep sub boom and long reverb tail"},
+    {"id": "impact-2", "seconds": 3, "influence": 0.6, "text": "Orchestral cinematic hit, taiko and low brass stab with deep boom and reverb tail"},
+    {"id": "sub-drop", "seconds": 3, "influence": 0.6, "text": "Deep sub bass drop boom, cinematic, dark"},
+    {"id": "shimmer", "seconds": 3, "influence": 0.5, "text": "Bright warm golden light reveal shimmer, glassy sparkle swell, cinematic"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic suspense riser, rising strings and noise building to a peak, ends abruptly"},
+    {"id": "heartbeat", "seconds": 6, "influence": 0.6, "text": "Slow deep cinematic heartbeat thumps, tense, isolated, no music"},
+    {"id": "footsteps-run", "seconds": 4, "influence": 0.6, "text": "Athlete sprinting on an outdoor running track, fast rhythmic spike footsteps, close microphone"},
+    {"id": "footsteps-slow", "seconds": 5, "influence": 0.6, "text": "Slow motion athlete footsteps on a track, deep heavy muffled thumps with reverb, cinematic slow motion"},
+    {"id": "takeoff", "seconds": 1.5, "influence": 0.6, "text": "Powerful athlete jump take-off, single hard foot plant thump on a track followed by a short air whoosh"},
+    {"id": "whoosh-slowmo", "seconds": 3, "influence": 0.5, "text": "Slow motion body flying through the air, deep stretched air whoosh, cinematic"},
+    {"id": "foam-land", "seconds": 1.5, "influence": 0.6, "text": "Body landing on its back on a large foam crash mat, soft heavy thud with a puff of air"},
+    {"id": "sand-land", "seconds": 1.5, "influence": 0.6, "text": "Athlete landing in a sand pit, gritty thud and sand spray"},
+    {"id": "bar-fall", "seconds": 2, "influence": 0.6, "text": "Light high jump crossbar knocked off and clattering onto the ground, hollow metallic bounce"},
+    {"id": "bar-rattle", "seconds": 2.5, "influence": 0.6, "text": "Thin metal crossbar trembling and rattling softly on its supports, then settling still"},
+    {"id": "crowd-roar", "seconds": 7, "influence": 0.5, "text": "Huge stadium crowd erupting into loud cheering and applause, roaring celebration"},
+    {"id": "crowd-gasp", "seconds": 3, "influence": 0.5, "text": "Large crowd gasping in surprise, then a confused murmur, no clear words"},
+    {"id": "crowd-puzzled", "seconds": 4, "influence": 0.5, "text": "Small crowd of spectators murmuring in confusion with a few light chuckles, outdoors, no clear words"},
+    {"id": "applause", "seconds": 5, "influence": 0.5, "text": "Warm enthusiastic applause from a crowd in a stadium"},
+    {"id": "camera-flash", "seconds": 3, "influence": 0.6, "text": "Several vintage 1960s camera flashbulbs popping and film camera shutters clicking"},
+    {"id": "whistle", "seconds": 1, "influence": 0.6, "text": "Official's whistle, one short blast in a stadium"},
+    {"id": "film-projector", "seconds": 10, "loop": true, "influence": 0.5, "text": "Old film projector running, steady clicking reel and motor whir"},
+    {"id": "typewriter", "seconds": 3, "influence": 0.6, "text": "Vintage typewriter typing a short line then a carriage return bell"},
+    {"id": "newspaper", "seconds": 1.5, "influence": 0.6, "text": "Newspaper page rustle and snap"},
+    {"id": "data-blip", "seconds": 1.5, "influence": 0.6, "text": "Soft futuristic interface blip and scanning beep"},
+    {"id": "rewind", "seconds": 2, "influence": 0.6, "text": "Tape rewind effect, fast reverse whoosh with warble"},
+    {"id": "plane", "seconds": 5, "influence": 0.5, "text": "1960s propeller airliner flying overhead, droning engines passing"},
+    {"id": "fish-flop", "seconds": 3, "influence": 0.6, "text": "Fish flopping on the wooden floor of a small boat, wet slaps and thumps"},
+    {"id": "click", "seconds": 1, "influence": 0.6, "text": "Soft user interface button click pop"},
+    {"id": "crowd-bed", "seconds": 15, "loop": true, "influence": 0.4, "text": "Large outdoor stadium crowd ambience, distant murmur and chatter, no clear words"},
+    {"id": "field-bed", "seconds": 15, "loop": true, "influence": 0.4, "text": "Outdoor school sports field ambience, birds, light wind, distant voices, no clear words"},
+    {"id": "gym-bed", "seconds": 15, "loop": true, "influence": 0.4, "text": "Indoor gymnasium ambience, echoing distant voices and sneaker squeaks, no clear words"},
+    {"id": "lab-bed", "seconds": 15, "loop": true, "influence": 0.4, "text": "Dark futuristic laboratory ambience, low electronic hum with faint soft data bleeps"},
+    {"id": "night-bed", "seconds": 15, "loop": true, "influence": 0.4, "text": "Hushed stadium at night, tense quiet crowd, faint wind, distant murmur, no clear words"}
+  ],
+  "music": {
+    "global": ["cinematic documentary film score", "instrumental", "high quality orchestral recording"],
+    "negative": ["vocals", "lyrics", "singing", "choir words", "edm drops", "comedy"],
+    "fallbackPrompt": "Instrumental cinematic documentary score, orchestral, emotional and evolving.",
+    "tracks": [
+      {
+        "id": "score-1",
+        "span": [0, 246.8],
+        "prompt": "Instrumental cinematic documentary score: a mysterious low pulse and sparse piano that builds, then soft warm period orchestral strings, then a curious, hopeful small-town theme that grows.",
+        "sections": [
+          {"name": "Hook pulse", "span": [0, 68.8], "styles": ["mysterious low synth pulse", "sparse piano notes", "suspense", "slowly building", "cinematic"]},
+          {"name": "Old ways", "span": [68.8, 136.08], "styles": ["soft orchestral strings", "nostalgic", "1950s documentary feel", "gentle pizzicato"]},
+          {"name": "The teenager", "span": [136.08, 190], "styles": ["warm acoustic guitar and strings", "small town", "curious", "light"]},
+          {"name": "Experimenting", "span": [190, 246.8], "styles": ["building strings", "wonder", "celesta", "hopeful", "rising momentum"]}
+        ]
+      },
+      {
+        "id": "score-2",
+        "span": [246.8, 495.168],
+        "prompt": "Instrumental documentary score: playful skeptical pizzicato and woodwinds, then dark glowing electronic textures with a steady analytical pulse that slowly builds wonder.",
+        "sections": [
+          {"name": "Skeptics", "span": [246.8, 339.4], "styles": ["playful pizzicato strings", "quirky woodwinds", "skeptical", "light percussion"]},
+          {"name": "Physics I", "span": [339.4, 417], "styles": ["dark ambient electronic textures", "soft analog synth pulse", "scientific", "glowing", "minimal"]},
+          {"name": "Physics II", "span": [417, 495.168], "styles": ["electronic arpeggio", "building wonder", "warm synth pads", "steady pulse", "resolving"]}
+        ]
+      },
+      {
+        "id": "score-3",
+        "span": [495.168, 651.888],
+        "prompt": "Instrumental sports documentary score: driving rhythmic percussion and strings for a training montage, then a grand orchestral Olympic build to a tense crescendo that stops abruptly.",
+        "sections": [
+          {"name": "Training", "span": [495.168, 562.368], "styles": ["driving rhythmic percussion", "staccato strings", "determined", "sports montage"]},
+          {"name": "Mexico City", "span": [562.368, 615], "styles": ["grand orchestral", "brass fanfare motif", "anticipation", "big stadium"]},
+          {"name": "The bar rises", "span": [615, 651.888], "styles": ["tense orchestral crescendo", "timpani rolls", "rising strings", "ends abruptly"]}
+        ]
+      },
+      {
+        "id": "score-4",
+        "span": [686.0, 737.612],
+        "prompt": "Instrumental: a triumphant orchestral explosion with brass and timpani, then an emotional soaring strings theme.",
+        "sections": [
+          {"name": "Triumph", "span": [686.0, 712], "styles": ["triumphant orchestral hit", "soaring brass", "timpani", "victory", "majestic"]},
+          {"name": "Reflection", "span": [712, 737.612], "styles": ["emotional strings", "warm horns", "proud", "slower"]}
+        ]
+      },
+      {
+        "id": "score-5",
+        "span": [737.612, 888.93],
+        "prompt": "Instrumental: inspiring modern strings and piano building, then an emotional reflective piano and strings ending that resolves and fades.",
+        "sections": [
+          {"name": "Legacy", "span": [737.612, 809.192], "styles": ["inspiring modern cinematic strings", "piano ostinato", "building", "uplifting"]},
+          {"name": "Remembering", "span": [809.192, 850], "styles": ["emotional solo piano", "soft strings", "tender", "reflective"]},
+          {"name": "Finale", "span": [850, 888.93], "styles": ["uplifting emotional strings and piano", "hopeful resolution", "gentle fade out"]}
+        ]
+      }
+    ]
+  }
+}

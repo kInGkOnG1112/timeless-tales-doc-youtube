@@ -1,0 +1,1734 @@
+{
+  "mode": "stt",
+  "fps": 30,
+  "voiceoverFile": "voiceover.mp3",
+  "voDuration": 90.67,
+  "duration": 93.67,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 13.83
+    },
+    {
+      "id": "mystery",
+      "start": 13.83,
+      "end": 26.51
+    },
+    {
+      "id": "idea",
+      "start": 26.51,
+      "end": 36.61
+    },
+    {
+      "id": "breakthrough",
+      "start": 36.61,
+      "end": 51.97
+    },
+    {
+      "id": "disappearance",
+      "start": 51.97,
+      "end": 66.49
+    },
+    {
+      "id": "reveal",
+      "start": 66.49,
+      "end": 80.93
+    },
+    {
+      "id": "closing",
+      "start": 80.93,
+      "end": 93.67
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Someone created a digital currency",
+      "scene": 0,
+      "start": 0.18,
+      "end": 2.3
+    },
+    {
+      "text": "that would challenge the financial world.",
+      "scene": 0,
+      "start": 2.38,
+      "end": 4.48
+    },
+    {
+      "text": "Its creator became famous worldwide...",
+      "scene": 0,
+      "start": 5.08,
+      "end": 7.64
+    },
+    {
+      "text": "but nobody knows who they really are.",
+      "scene": 0,
+      "start": 8.22,
+      "end": 10.52
+    },
+    {
+      "text": "And then, they disappeared.",
+      "scene": 0,
+      "start": 11.16,
+      "end": 13.12
+    },
+    {
+      "text": "Back in 2008, the world was facing a major financial crisis.",
+      "scene": 1,
+      "start": 14.18,
+      "end": 18.54
+    },
+    {
+      "text": "Trust in traditional financial institutions was shaken,",
+      "scene": 1,
+      "start": 19.18,
+      "end": 22.36
+    },
+    {
+      "text": "and a mysterious idea began circulating online.",
+      "scene": 1,
+      "start": 22.88,
+      "end": 26.16
+    },
+    {
+      "text": "A system was proposed that could allow people",
+      "scene": 2,
+      "start": 26.86,
+      "end": 29.4
+    },
+    {
+      "text": "to transfer value over the internet",
+      "scene": 2,
+      "start": 29.46,
+      "end": 31.64
+    },
+    {
+      "text": "without depending on a central bank",
+      "scene": 2,
+      "start": 32.02,
+      "end": 34.08
+    },
+    {
+      "text": "or a single controlling institution.",
+      "scene": 2,
+      "start": 34.14,
+      "end": 36.18
+    },
+    {
+      "text": "In 2009, the system went live.",
+      "scene": 3,
+      "start": 36.96,
+      "end": 39.74
+    },
+    {
+      "text": "It used cryptography and a shared digital ledger",
+      "scene": 3,
+      "start": 40.38,
+      "end": 43.44
+    },
+    {
+      "text": "to record transactions.",
+      "scene": 3,
+      "start": 43.5,
+      "end": 44.92
+    },
+    {
+      "text": "Instead of relying on one central authority,",
+      "scene": 3,
+      "start": 45.56,
+      "end": 48
+    },
+    {
+      "text": "computers across a network helped maintain the system.",
+      "scene": 3,
+      "start": 48.5,
+      "end": 51.62
+    },
+    {
+      "text": "But the creator remained mysterious.",
+      "scene": 4,
+      "start": 52.32,
+      "end": 54.7
+    },
+    {
+      "text": "They communicated through online messages,",
+      "scene": 4,
+      "start": 55.34,
+      "end": 57.52
+    },
+    {
+      "text": "contributed to the early project,",
+      "scene": 4,
+      "start": 57.84,
+      "end": 59.52
+    },
+    {
+      "text": "and eventually stopped communicating.",
+      "scene": 4,
+      "start": 59.98,
+      "end": 62.24
+    },
+    {
+      "text": "Their true identity was never conclusively established.",
+      "scene": 4,
+      "start": 62.94,
+      "end": 66.18
+    },
+    {
+      "text": "The name was Satoshi Nakamoto.",
+      "scene": 5,
+      "start": 66.84,
+      "end": 69.16
+    },
+    {
+      "text": "The creation was Bitcoin.",
+      "scene": 5,
+      "start": 69.72,
+      "end": 71.84
+    },
+    {
+      "text": "To this day, nobody has conclusively proven",
+      "scene": 5,
+      "start": 72.62,
+      "end": 75.68
+    },
+    {
+      "text": "who Satoshi really is.",
+      "scene": 5,
+      "start": 75.76,
+      "end": 77.42
+    },
+    {
+      "text": "It could have been one person...",
+      "scene": 5,
+      "start": 78.06,
+      "end": 79.7
+    },
+    {
+      "text": "or even a group.",
+      "scene": 5,
+      "start": 79.78,
+      "end": 80.62
+    },
+    {
+      "text": "A mysterious creator.",
+      "scene": 6,
+      "start": 81.28,
+      "end": 82.68
+    },
+    {
+      "text": "A revolutionary idea.",
+      "scene": 6,
+      "start": 83.18,
+      "end": 84.74
+    },
+    {
+      "text": "And one question that remains unanswered:",
+      "scene": 6,
+      "start": 85.42,
+      "end": 87.8
+    },
+    {
+      "text": "Who was Satoshi Nakamoto?",
+      "scene": 6,
+      "start": 88.44,
+      "end": 90.48
+    }
+  ],
+  "words": [
+    {
+      "text": "Someone",
+      "start": 0.18,
+      "end": 0.52,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "created",
+      "start": 0.6,
+      "end": 1.04,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 1.1,
+      "end": 1.22,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "digital",
+      "start": 1.28,
+      "end": 1.64,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "currency",
+      "start": 1.76,
+      "end": 2.3,
+      "phrase": 0,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "that",
+      "start": 2.38,
+      "end": 2.48,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "would",
+      "start": 2.52,
+      "end": 2.7,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "challenge",
+      "start": 2.8,
+      "end": 3.24,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 3.3,
+      "end": 3.38,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "financial",
+      "start": 3.46,
+      "end": 3.98,
+      "phrase": 1,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "world.",
+      "start": 4.1,
+      "end": 4.48,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "Its",
+      "start": 5.08,
+      "end": 5.22,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "creator",
+      "start": 5.28,
+      "end": 5.76,
+      "phrase": 2,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "became",
+      "start": 5.82,
+      "end": 6.24,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "famous",
+      "start": 6.34,
+      "end": 6.78,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "worldwide...",
+      "start": 6.86,
+      "end": 7.64,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "but",
+      "start": 8.22,
+      "end": 8.4,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "nobody",
+      "start": 8.52,
+      "end": 8.92,
+      "phrase": 3,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "knows",
+      "start": 8.98,
+      "end": 9.38,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "who",
+      "start": 9.42,
+      "end": 9.52,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "they",
+      "start": 9.58,
+      "end": 9.76,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "really",
+      "start": 9.84,
+      "end": 10.14,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "are.",
+      "start": 10.26,
+      "end": 10.52,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "And",
+      "start": 11.16,
+      "end": 11.3,
+      "phrase": 4,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "then,",
+      "start": 11.36,
+      "end": 11.68,
+      "phrase": 4,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "they",
+      "start": 12.2,
+      "end": 12.34,
+      "phrase": 4,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "disappeared.",
+      "start": 12.4,
+      "end": 13.12,
+      "phrase": 4,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "Back",
+      "start": 14.18,
+      "end": 14.38,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "in",
+      "start": 14.42,
+      "end": 14.52,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "2008,",
+      "start": 14.72,
+      "end": 15.4,
+      "phrase": 5,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "the",
+      "start": 15.76,
+      "end": 15.86,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "world",
+      "start": 15.92,
+      "end": 16.2,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 16.239,
+      "end": 16.379,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "facing",
+      "start": 16.46,
+      "end": 16.78,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 16.84,
+      "end": 16.88,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "major",
+      "start": 17.06,
+      "end": 17.44,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "financial",
+      "start": 17.5,
+      "end": 17.98,
+      "phrase": 5,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "crisis.",
+      "start": 18.04,
+      "end": 18.54,
+      "phrase": 5,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "Trust",
+      "start": 19.18,
+      "end": 19.56,
+      "phrase": 6,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "in",
+      "start": 19.62,
+      "end": 19.7,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "traditional",
+      "start": 19.76,
+      "end": 20.26,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "financial",
+      "start": 20.38,
+      "end": 20.84,
+      "phrase": 6,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "institutions",
+      "start": 20.9,
+      "end": 21.68,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 21.74,
+      "end": 21.88,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "shaken,",
+      "start": 21.94,
+      "end": 22.36,
+      "phrase": 6,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "and",
+      "start": 22.88,
+      "end": 22.98,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 23.02,
+      "end": 23.06,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "mysterious",
+      "start": 23.1,
+      "end": 23.8,
+      "phrase": 7,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "idea",
+      "start": 23.92,
+      "end": 24.38,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "began",
+      "start": 24.46,
+      "end": 24.82,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "circulating",
+      "start": 24.92,
+      "end": 25.5,
+      "phrase": 7,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "online.",
+      "start": 25.58,
+      "end": 26.16,
+      "phrase": 7,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "A",
+      "start": 26.86,
+      "end": 26.92,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "system",
+      "start": 27.02,
+      "end": 27.36,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 27.42,
+      "end": 27.54,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "proposed",
+      "start": 27.6,
+      "end": 28.32,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 28.38,
+      "end": 28.5,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "could",
+      "start": 28.54,
+      "end": 28.66,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "allow",
+      "start": 28.72,
+      "end": 29.06,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "people",
+      "start": 29.12,
+      "end": 29.4,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 29.46,
+      "end": 29.56,
+      "phrase": 9,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "transfer",
+      "start": 29.64,
+      "end": 30.2,
+      "phrase": 9,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "value",
+      "start": 30.3,
+      "end": 30.74,
+      "phrase": 9,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "over",
+      "start": 30.84,
+      "end": 31,
+      "phrase": 9,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 31.06,
+      "end": 31.14,
+      "phrase": 9,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "internet",
+      "start": 31.2,
+      "end": 31.64,
+      "phrase": 9,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "without",
+      "start": 32.02,
+      "end": 32.34,
+      "phrase": 10,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "depending",
+      "start": 32.4,
+      "end": 32.84,
+      "phrase": 10,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "on",
+      "start": 32.9,
+      "end": 32.98,
+      "phrase": 10,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 33.02,
+      "end": 33.08,
+      "phrase": 10,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "central",
+      "start": 33.18,
+      "end": 33.52,
+      "phrase": 10,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "bank",
+      "start": 33.6,
+      "end": 34.08,
+      "phrase": 10,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "or",
+      "start": 34.14,
+      "end": 34.22,
+      "phrase": 11,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 34.3,
+      "end": 34.36,
+      "phrase": 11,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "single",
+      "start": 34.48,
+      "end": 34.82,
+      "phrase": 11,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "controlling",
+      "start": 34.86,
+      "end": 35.4,
+      "phrase": 11,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "institution.",
+      "start": 35.46,
+      "end": 36.18,
+      "phrase": 11,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "In",
+      "start": 36.96,
+      "end": 37.08,
+      "phrase": 12,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "2009,",
+      "start": 37.26,
+      "end": 38.08,
+      "phrase": 12,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "the",
+      "start": 38.42,
+      "end": 38.52,
+      "phrase": 12,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "system",
+      "start": 38.6,
+      "end": 38.94,
+      "phrase": 12,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "went",
+      "start": 39.02,
+      "end": 39.22,
+      "phrase": 12,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "live.",
+      "start": 39.3,
+      "end": 39.74,
+      "phrase": 12,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "It",
+      "start": 40.38,
+      "end": 40.48,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "used",
+      "start": 40.58,
+      "end": 40.82,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "cryptography",
+      "start": 40.88,
+      "end": 41.84,
+      "phrase": 13,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "and",
+      "start": 41.9,
+      "end": 41.98,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 42.04,
+      "end": 42.1,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "shared",
+      "start": 42.18,
+      "end": 42.58,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "digital",
+      "start": 42.64,
+      "end": 43,
+      "phrase": 13,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "ledger",
+      "start": 43.1,
+      "end": 43.44,
+      "phrase": 13,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "to",
+      "start": 43.5,
+      "end": 43.58,
+      "phrase": 14,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "record",
+      "start": 43.64,
+      "end": 44.04,
+      "phrase": 14,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "transactions.",
+      "start": 44.12,
+      "end": 44.92,
+      "phrase": 14,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "Instead",
+      "start": 45.56,
+      "end": 45.88,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 45.92,
+      "end": 46,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "relying",
+      "start": 46.04,
+      "end": 46.44,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "on",
+      "start": 46.5,
+      "end": 46.66,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "one",
+      "start": 46.78,
+      "end": 47,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "central",
+      "start": 47.1,
+      "end": 47.42,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "authority,",
+      "start": 47.48,
+      "end": 48,
+      "phrase": 15,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "computers",
+      "start": 48.5,
+      "end": 49.06,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "across",
+      "start": 49.12,
+      "end": 49.52,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 49.58,
+      "end": 49.66,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "network",
+      "start": 49.72,
+      "end": 50.2,
+      "phrase": 16,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "helped",
+      "start": 50.26,
+      "end": 50.52,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "maintain",
+      "start": 50.58,
+      "end": 51.08,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 51.12,
+      "end": 51.2,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "system.",
+      "start": 51.26,
+      "end": 51.62,
+      "phrase": 16,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "But",
+      "start": 52.32,
+      "end": 52.42,
+      "phrase": 17,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 52.46,
+      "end": 52.54,
+      "phrase": 17,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "creator",
+      "start": 52.62,
+      "end": 53.14,
+      "phrase": 17,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "remained",
+      "start": 53.44,
+      "end": 53.9,
+      "phrase": 17,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "mysterious.",
+      "start": 53.94,
+      "end": 54.7,
+      "phrase": 17,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "They",
+      "start": 55.34,
+      "end": 55.44,
+      "phrase": 18,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "communicated",
+      "start": 55.5,
+      "end": 56.2,
+      "phrase": 18,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "through",
+      "start": 56.24,
+      "end": 56.46,
+      "phrase": 18,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "online",
+      "start": 56.56,
+      "end": 56.96,
+      "phrase": 18,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "messages,",
+      "start": 57.02,
+      "end": 57.52,
+      "phrase": 18,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "contributed",
+      "start": 57.84,
+      "end": 58.44,
+      "phrase": 19,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 58.48,
+      "end": 58.56,
+      "phrase": 19,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 58.6,
+      "end": 58.68,
+      "phrase": 19,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "early",
+      "start": 58.72,
+      "end": 58.98,
+      "phrase": 19,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "project,",
+      "start": 59.02,
+      "end": 59.52,
+      "phrase": 19,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "and",
+      "start": 59.98,
+      "end": 60.08,
+      "phrase": 20,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "eventually",
+      "start": 60.14,
+      "end": 60.7,
+      "phrase": 20,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "stopped",
+      "start": 61.16,
+      "end": 61.48,
+      "phrase": 20,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "communicating.",
+      "start": 61.54,
+      "end": 62.24,
+      "phrase": 20,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "Their",
+      "start": 62.94,
+      "end": 63.1,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "true",
+      "start": 63.2,
+      "end": 63.4,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "identity",
+      "start": 63.5,
+      "end": 64.12,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 64.2,
+      "end": 64.379,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "never",
+      "start": 64.519,
+      "end": 64.78,
+      "phrase": 21,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "conclusively",
+      "start": 64.84,
+      "end": 65.48,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "established.",
+      "start": 65.54,
+      "end": 66.18,
+      "phrase": 21,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "The",
+      "start": 66.84,
+      "end": 66.94,
+      "phrase": 22,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "name",
+      "start": 67.02,
+      "end": 67.62,
+      "phrase": 22,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 67.7,
+      "end": 67.82,
+      "phrase": 22,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Satoshi",
+      "start": 67.86,
+      "end": 68.4,
+      "phrase": 22,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Nakamoto.",
+      "start": 68.46,
+      "end": 69.16,
+      "phrase": 22,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "The",
+      "start": 69.72,
+      "end": 69.8,
+      "phrase": 23,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "creation",
+      "start": 69.86,
+      "end": 70.44,
+      "phrase": 23,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 70.94,
+      "end": 71.12,
+      "phrase": 23,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Bitcoin.",
+      "start": 71.22,
+      "end": 71.84,
+      "phrase": 23,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "To",
+      "start": 72.62,
+      "end": 72.7,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "this",
+      "start": 72.74,
+      "end": 72.94,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "day,",
+      "start": 73.02,
+      "end": 73.32,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "nobody",
+      "start": 73.82,
+      "end": 74.22,
+      "phrase": 24,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "has",
+      "start": 74.26,
+      "end": 74.4,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "conclusively",
+      "start": 74.46,
+      "end": 75.2,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "proven",
+      "start": 75.26,
+      "end": 75.68,
+      "phrase": 24,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "who",
+      "start": 75.76,
+      "end": 76.02,
+      "phrase": 25,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Satoshi",
+      "start": 76.08,
+      "end": 76.68,
+      "phrase": 25,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "really",
+      "start": 76.76,
+      "end": 77.04,
+      "phrase": 25,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "is.",
+      "start": 77.14,
+      "end": 77.42,
+      "phrase": 25,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "It",
+      "start": 78.06,
+      "end": 78.14,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "could",
+      "start": 78.18,
+      "end": 78.32,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "have",
+      "start": 78.34,
+      "end": 78.44,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "been",
+      "start": 78.48,
+      "end": 78.64,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "one",
+      "start": 78.74,
+      "end": 78.9,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "person...",
+      "start": 78.98,
+      "end": 79.7,
+      "phrase": 26,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "or",
+      "start": 79.78,
+      "end": 79.88,
+      "phrase": 27,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "even",
+      "start": 79.94,
+      "end": 80.1,
+      "phrase": 27,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 80.16,
+      "end": 80.22,
+      "phrase": 27,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "group.",
+      "start": 80.3,
+      "end": 80.62,
+      "phrase": 27,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "A",
+      "start": 81.28,
+      "end": 81.32,
+      "phrase": 28,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "mysterious",
+      "start": 81.36,
+      "end": 82.14,
+      "phrase": 28,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "creator.",
+      "start": 82.22,
+      "end": 82.68,
+      "phrase": 28,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "A",
+      "start": 83.18,
+      "end": 83.32,
+      "phrase": 29,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "revolutionary",
+      "start": 83.4,
+      "end": 84.2,
+      "phrase": 29,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "idea.",
+      "start": 84.32,
+      "end": 84.74,
+      "phrase": 29,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "And",
+      "start": 85.42,
+      "end": 85.56,
+      "phrase": 30,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "one",
+      "start": 85.68,
+      "end": 85.86,
+      "phrase": 30,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "question",
+      "start": 85.92,
+      "end": 86.36,
+      "phrase": 30,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 86.4,
+      "end": 86.52,
+      "phrase": 30,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "remains",
+      "start": 86.56,
+      "end": 87.12,
+      "phrase": 30,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "unanswered:",
+      "start": 87.22,
+      "end": 87.8,
+      "phrase": 30,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "Who",
+      "start": 88.44,
+      "end": 88.68,
+      "phrase": 31,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 88.78,
+      "end": 89.16,
+      "phrase": 31,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "Satoshi",
+      "start": 89.22,
+      "end": 89.76,
+      "phrase": 31,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "Nakamoto?",
+      "start": 89.82,
+      "end": 90.48,
+      "phrase": 31,
+      "scene": 6,
+      "hl": true
+    }
+  ],
+  "cues": {
+    "created": 0.6,
+    "currency": 1.76,
+    "challenge": 2.8,
+    "worldwide": 6.86,
+    "nobody1": 8.52,
+    "disappeared": 12.4,
+    "y2008": 14.72,
+    "crisis": 18.04,
+    "trust": 19.18,
+    "shaken": 21.94,
+    "idea1": 23.92,
+    "online1": 25.58,
+    "proposed": 27.6,
+    "transfer": 29.64,
+    "internet": 31.2,
+    "bank": 33.6,
+    "controlling": 34.86,
+    "y2009": 37.26,
+    "live": 39.3,
+    "cryptography": 40.88,
+    "ledger": 43.1,
+    "transactions": 44.12,
+    "authority": 47.48,
+    "computers": 48.5,
+    "network": 49.72,
+    "mysterious2": 53.94,
+    "messages": 57.02,
+    "contributed": 57.84,
+    "stopped": 61.16,
+    "identity": 63.5,
+    "established": 65.54,
+    "satoshi1": 67.86,
+    "nakamoto1": 68.46,
+    "bitcoin": 71.22,
+    "proven": 75.26,
+    "really2": 76.76,
+    "person": 78.98,
+    "group": 80.3,
+    "mysterious3": 81.36,
+    "revolutionary": 83.4,
+    "question": 85.92,
+    "unanswered": 87.22,
+    "who3": 88.44,
+    "nakamoto3": 89.82
+  }
+}

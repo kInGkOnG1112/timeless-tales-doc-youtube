@@ -1,0 +1,43 @@
+{
+  "sfx": [
+    {"id": "cursor-tick", "seconds": 1, "influence": 0.7, "text": "Single soft digital cursor blink tick, tiny clean electronic click, close up, minimal"},
+    {"id": "typing", "seconds": 3, "influence": 0.7, "text": "Fast quiet typing on a modern laptop keyboard, soft key clicks, close up"},
+    {"id": "ui-answer", "seconds": 2, "influence": 0.6, "text": "Soft futuristic interface response sound, gentle glassy digital chime with a subtle data shimmer"},
+    {"id": "data-burst", "seconds": 2, "influence": 0.6, "text": "Quick futuristic data transmission burst, fast digital chirps and glitchy shimmer"},
+    {"id": "glitch", "seconds": 1.2, "influence": 0.6, "text": "Short digital glitch stutter, crisp electronic interference, cinematic transition"},
+    {"id": "digital-pulse", "seconds": 2, "influence": 0.6, "text": "Single deep synthesized digital pulse with a soft bass thump and electronic tail"},
+    {"id": "relay-clicks", "seconds": 4, "influence": 0.6, "text": "Vintage 1950s computer relays clicking rapidly, mechanical switches chattering, vacuum tube room"},
+    {"id": "tape-reel", "seconds": 4, "influence": 0.6, "text": "Old magnetic tape drive reels spinning and whirring, vintage mainframe computer, mechanical"},
+    {"id": "teletype", "seconds": 3, "influence": 0.6, "text": "Vintage teletype printer clattering out a short line of text, 1950s computer terminal"},
+    {"id": "chalk", "seconds": 3, "influence": 0.7, "text": "Chalk writing quickly on a blackboard, scratchy taps and strokes, close up"},
+    {"id": "paper-shuffle", "seconds": 2, "influence": 0.6, "text": "Stack of research papers dropped and shuffled on a wooden desk"},
+    {"id": "power-down", "seconds": 2.5, "influence": 0.6, "text": "Old electronic machine powering down, descending hum and relay clunk, lights going out"},
+    {"id": "processing", "seconds": 4, "influence": 0.6, "text": "Modern computer processing sound, soft rapid electronic beeps and data chatter, futuristic, subtle"},
+    {"id": "server-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "Modern data center server room ambience, steady cooling fans, low electrical hum, no voices"},
+    {"id": "machine-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "1950s computer room ambience, low hum of vacuum tube machines, faint relay ticks, ventilation, no voices"},
+    {"id": "electric-hum", "seconds": 4, "influence": 0.6, "text": "Low electrical hum of old computer equipment, subtle buzzing"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "digital-whoosh", "seconds": 1.6, "influence": 0.6, "text": "Modern clean digital transition whoosh with glitchy shimmer, futuristic interface swipe"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense futuristic cinematic riser, rising synth and noise building to a peak, ends abruptly"},
+    {"id": "impact-1", "seconds": 3, "influence": 0.6, "text": "Massive cinematic trailer impact hit with deep sub boom and long reverb tail"},
+    {"id": "impact-2", "seconds": 3, "influence": 0.6, "text": "Futuristic cinematic hit, deep synth boom with metallic digital texture and reverb tail"},
+    {"id": "sub-drop", "seconds": 3, "influence": 0.6, "text": "Deep sub bass drop boom, cinematic, dark"},
+    {"id": "shimmer", "seconds": 3, "influence": 0.5, "text": "Bright cool crystalline light reveal shimmer, glassy sparkle swell, cinematic"},
+    {"id": "heartbeat", "seconds": 4, "influence": 0.6, "text": "Slow deep cinematic heartbeat thumps, tense"},
+    {"id": "ui-chime", "seconds": 2, "influence": 0.6, "text": "Soft elegant modern notification chime, warm, single tone with gentle tail"}
+  ],
+  "music": {
+    "global": ["cinematic documentary score", "futuristic suspense", "dark synth pads", "pulsing electronic textures", "subtle strings", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm drop", "drum kit", "comedy"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["mysterious synth drone", "soft digital arpeggio", "curious", "sparse", "modern"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["dark ambient pads", "single low piano notes", "questioning", "slow"]},
+      {"name": "Beginning", "key": "beginning", "styles": ["retro analog synth pulses", "curious", "ticking motif", "wonder", "gently building"]},
+      {"name": "Struggle", "key": "struggle", "styles": ["tense low strings", "slow", "melancholic", "darker", "heavy"]},
+      {"name": "Breakthrough", "key": "breakthrough", "styles": ["building electronic arpeggios", "driving pulse", "rising strings", "accelerating", "crescendo"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["epic cinematic peak", "powerful synth and orchestral swell", "awe", "majestic"]},
+      {"name": "Resolution", "key": "closing", "styles": ["hopeful modern piano and soft synth", "warm", "reflective", "gentle fade out"]}
+    ]
+  }
+}

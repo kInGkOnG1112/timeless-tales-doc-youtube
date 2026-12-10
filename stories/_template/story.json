@@ -1,0 +1,51 @@
+{
+  "title": "TODO: working title",
+  "tail": 1.6,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "TODO: paste the hook lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "context",
+      "phrases": [
+        "TODO: paste the context lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "idea",
+      "phrases": [
+        "TODO: paste the idea lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "struggle",
+      "phrases": [
+        "TODO: paste the struggle lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "TODO: paste the breakthrough lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "TODO: paste the reveal lines of the narration here, one phrase per caption line."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "TODO: paste the closing lines of the narration here, one phrase per caption line."
+      ]
+    }
+  ],
+  "highlights": [],
+  "cues": {}
+}

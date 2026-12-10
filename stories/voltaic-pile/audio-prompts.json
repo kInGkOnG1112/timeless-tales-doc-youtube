@@ -1,0 +1,39 @@
+{
+  "sfx": [
+    {"id": "drone", "seconds": 12, "loop": true, "influence": 0.5, "text": "Dark low cinematic drone, mysterious suspense atmosphere, subtle and deep, no hum, no buzz"},
+    {"id": "lab-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Quiet old stone room at night, candle flames softly flickering, faint wind outside a window, occasional creak of wood, no voices"},
+    {"id": "city-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Distant modern city at night from a rooftop, soft traffic wash, far away hum of the city, calm, no voices, no sirens"},
+    {"id": "candle-light", "seconds": 1.5, "influence": 0.6, "text": "Match striking and a candle wick catching, soft whoomp of a small flame"},
+    {"id": "cloth-rustle", "seconds": 2, "influence": 0.7, "text": "Heavy linen cloth rustling softly as fingers touch it, close up"},
+    {"id": "paper-flutter", "seconds": 3, "influence": 0.6, "text": "Tiny scraps of paper fluttering and lifting off a wooden table, delicate light rustle, magical, close"},
+    {"id": "glass-clink", "seconds": 1.2, "influence": 0.7, "text": "Delicate glass flask clink on a wooden shelf, soft ring"},
+    {"id": "quill", "seconds": 3, "influence": 0.7, "text": "Quill pen scratching on old paper, handwriting, close up"},
+    {"id": "page-turn", "seconds": 1, "influence": 0.7, "text": "Single old paper notebook page turning"},
+    {"id": "disc-place", "seconds": 1.2, "influence": 0.7, "text": "Small flat disc placed carefully on top of a stack of discs, soft muted click, close up"},
+    {"id": "pulse", "seconds": 2.5, "influence": 0.6, "text": "Single soft warm glowing swell that blooms and fades away, gentle airy whoosh, magical, no zap, no crackle"},
+    {"id": "flow-tone", "seconds": 6, "influence": 0.5, "text": "Warm continuous shimmering tone that keeps flowing, soft rising glassy pad, steady and hopeful, no buzz"},
+    {"id": "electric-hum", "seconds": 4, "influence": 0.6, "text": "Soft steady electric current hum with faint crackle, warm and clean, low volume"},
+    {"id": "telegraph", "seconds": 1.5, "influence": 0.7, "text": "Old brass telegraph key tapping a few quick clicks"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with a subtle shimmer tail"},
+    {"id": "light-sweep", "seconds": 2, "influence": 0.6, "text": "Bright airy cinematic light sweep transition, rising shimmer whoosh, clean"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic riser with strings building to a peak, ends abruptly"},
+    {"id": "impact-1", "seconds": 2.5, "influence": 0.6, "text": "Huge deep cinematic impact hit with a warm resonant ring, trailer boom, long tail"},
+    {"id": "impact-2", "seconds": 2, "influence": 0.6, "text": "Deep punchy cinematic boom hit, short tail"},
+    {"id": "sub-drop", "seconds": 2.5, "influence": 0.6, "text": "Deep cinematic sub bass drop, dark braam tail"},
+    {"id": "shimmer", "seconds": 2, "influence": 0.6, "text": "Warm magical shimmer, soft sparkling chime, uplifting"},
+    {"id": "film-flicker", "seconds": 2, "influence": 0.6, "text": "Old film projector starting, soft clicking flicker, vintage"}
+  ],
+  "music": {
+    "global": ["cinematic historical documentary score", "orchestral", "strings", "piano", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm", "comedy", "electric guitar", "drums kit"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["dark mystery", "low strings drone", "sparse piano", "suspense", "intrigue"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["mysterious", "curious solo piano", "soft celesta", "18th century", "wonder"]},
+      {"name": "Discovery", "key": "discovery", "styles": ["curious", "pizzicato strings", "gentle ostinato", "building interest"]},
+      {"name": "Breakthrough", "key": "breakthrough", "styles": ["building", "rising strings", "steady pulse", "anticipation", "dramatic crescendo"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["powerful cinematic swell", "warm brass and strings", "awe", "triumphant"]},
+      {"name": "Impact", "key": "impact", "styles": ["inspiring", "warm emotional orchestral", "hopeful piano", "modern wonder", "slow fade out"]}
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "doc-youtube",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One Remotion studio for every 16:9 YouTube mini-documentary (1920x1080). Each video is a folder in stories/<slug>/.",
+  "scripts": {
+    "studio": "remotion studio",
+    "new": "node scripts/new-story.mjs",
+    "make": "node scripts/make.mjs",
+    "prepare-vo": "node scripts/prepare-voiceover.mjs",
+    "transcribe": "node scripts/transcribe.mjs",
+    "timeline": "node scripts/build-timeline.mjs",
+    "audio": "node scripts/generate-audio.mjs",
+    "photos": "node scripts/fetch-photos.mjs",
+    "scan": "node scripts/scan-audio.mjs",
+    "stills": "node scripts/stills.mjs",
+    "refs": "node scripts/ref-stills.mjs",
+    "sheet": "node scripts/contact-sheet.mjs",
+    "check-audio": "node scripts/check-audio.mjs",
+    "render": "node scripts/render.mjs",
+    "stories": "node scripts/list-stories.mjs",
+    "typecheck": "tsc --noEmit",
+    "overlays": "node scripts/make-overlays.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

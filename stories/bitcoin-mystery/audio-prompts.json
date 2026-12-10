@@ -1,0 +1,40 @@
+{
+  "sfx": [
+    {"id": "typing", "seconds": 3, "influence": 0.7, "text": "Quiet typing on an older computer keyboard at night, soft plastic key clicks, close up, intimate"},
+    {"id": "tx-blip", "seconds": 1.2, "influence": 0.6, "text": "Soft digital transaction confirmation blip, small warm electronic chime with a tiny metallic glint"},
+    {"id": "tx-flow", "seconds": 2.5, "influence": 0.6, "text": "Stream of small digital data packets passing by, soft electronic chirps travelling left to right"},
+    {"id": "crypto-process", "seconds": 4, "influence": 0.6, "text": "Cryptographic processing sound, fast soft computer ticks and hashing chatter, subtle, futuristic"},
+    {"id": "block-lock", "seconds": 1.2, "influence": 0.6, "text": "Heavy digital lock clicking shut, satisfying low mechanical-electronic clunk"},
+    {"id": "suspense-drone", "seconds": 8, "influence": 0.5, "text": "Low ominous suspense drone, deep sub bass rumble, slow dark tension, cinematic"},
+    {"id": "glitch", "seconds": 1.2, "influence": 0.6, "text": "Short digital glitch stutter, crisp electronic interference, cinematic transition"},
+    {"id": "dissolve", "seconds": 2.5, "influence": 0.6, "text": "Digital disappearance effect, shimmering particles dissolving away into silence, reverse reverb whisper"},
+    {"id": "paper", "seconds": 2, "influence": 0.6, "text": "Newspaper pages turning and rustling, close up"},
+    {"id": "tv-news", "seconds": 4, "influence": 0.5, "text": "Muffled television news broadcast heard from another room, indistinct, no clear words, low"},
+    {"id": "heartbeat", "seconds": 3, "influence": 0.6, "text": "Slow deep cinematic heartbeat thump, tense, two beats"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "digital-whoosh", "seconds": 1.6, "influence": 0.6, "text": "Modern clean digital transition whoosh with glitchy shimmer"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic riser building to a peak, rising synth and strings, suspense, ends abruptly"},
+    {"id": "impact-1", "seconds": 2.5, "influence": 0.6, "text": "Huge deep cinematic impact hit with a golden metallic ring, trailer boom, long tail"},
+    {"id": "impact-2", "seconds": 2, "influence": 0.6, "text": "Deep punchy cinematic boom hit, dark, short tail"},
+    {"id": "sub-drop", "seconds": 2.5, "influence": 0.6, "text": "Deep cinematic sub bass drop, trailer braam tail"},
+    {"id": "coin-shimmer", "seconds": 2, "influence": 0.6, "text": "Golden magical shimmer with a soft metallic coin ring, sparkling"},
+    {"id": "power-down", "seconds": 2.5, "influence": 0.6, "text": "Old computer monitor switching off, short electric pop and fading hum"},
+    {"id": "city-night", "seconds": 14, "loop": true, "influence": 0.4, "text": "Distant city financial district at night ambience, faint traffic, wind between towers, no voices"},
+    {"id": "computer-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "Quiet room at night with a computer humming, fan whir, faint electrical buzz, no voices"},
+    {"id": "server-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "Data center server room ambience, steady cooling fans, low electrical hum, no voices"}
+  ],
+  "music": {
+    "global": ["cinematic investigative documentary score", "dark suspense", "mysterious", "low synth pads", "pulsing electronic textures", "subtle strings", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm drop", "drum kit", "comedy", "happy"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["ominous low drone", "single piano notes", "mysterious", "sparse", "tense"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["investigative ticking pulse", "dark strings", "serious", "uneasy"]},
+      {"name": "Idea", "key": "idea", "styles": ["curious synth arpeggio", "intrigue", "slowly building"]},
+      {"name": "Breakthrough", "key": "breakthrough", "styles": ["driving electronic pulse", "rising tension", "rhythmic", "building"]},
+      {"name": "Disappearance", "key": "disappearance", "styles": ["sparse", "lonely piano", "cold ambient pads", "fading", "melancholic"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["dramatic cinematic swell", "deep brass and strings", "gold", "awe", "mysterious"]},
+      {"name": "Closing", "key": "closing", "styles": ["sombre", "unresolved", "low pads", "questioning", "slow fade out"]}
+    ]
+  }
+}

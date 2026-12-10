@@ -1,0 +1,35 @@
+{
+  "sfx": [
+    {"id": "lab-ambience", "seconds": 22, "loop": true, "influence": 0.4, "text": "Quiet 1920s laboratory room tone, faint hiss of a gas burner, distant clock ticking, soft glassware settling, old building creaks, very subtle, no voices"},
+    {"id": "light-switch-hum", "seconds": 2.5, "influence": 0.6, "text": "Old electric lamp clicking on with a low warm filament hum and faint flicker buzz"},
+    {"id": "door-creak", "seconds": 2.5, "influence": 0.6, "text": "Heavy old wooden laboratory door slowly creaking open, 1920s building"},
+    {"id": "footsteps", "seconds": 4, "influence": 0.6, "text": "Slow footsteps of leather dress shoes on old wooden floorboards, a man walking calmly across a room"},
+    {"id": "page-flip", "seconds": 1.5, "influence": 0.7, "text": "Single page of an old paper notebook being turned, close up"},
+    {"id": "glass-clink", "seconds": 1.5, "influence": 0.7, "text": "Glass petri dish lid lifted with a delicate glass clink, close up, clean"},
+    {"id": "glass-set-down", "seconds": 1.5, "influence": 0.7, "text": "Glass petri dish gently placed down on a wooden bench, soft glass tap"},
+    {"id": "microscope-focus", "seconds": 2, "influence": 0.7, "text": "Brass microscope focus knob turning, fine mechanical ratchet clicks, close up"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "whoosh-3", "seconds": 2, "influence": 0.6, "text": "Slow reverse whoosh building into a soft suck, cinematic transition"},
+    {"id": "impact-1", "seconds": 3, "influence": 0.6, "text": "Massive cinematic trailer impact hit with deep sub boom and long reverb tail"},
+    {"id": "impact-2", "seconds": 3, "influence": 0.6, "text": "Orchestral cinematic hit, taiko and low brass stab with deep boom and reverb tail"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic suspense riser, rising strings and noise building to a peak, ends abruptly"},
+    {"id": "sub-drop", "seconds": 3, "influence": 0.6, "text": "Deep sub bass drop boom, cinematic, dark"},
+    {"id": "shimmer", "seconds": 3, "influence": 0.5, "text": "Bright magical light reveal shimmer, glassy sparkle swell, cinematic"},
+    {"id": "bubble-micro", "seconds": 3, "influence": 0.5, "text": "Soft organic microscopic bubbling and squelch textures, subtle, scientific, eerie"},
+    {"id": "heartbeat", "seconds": 4, "influence": 0.6, "text": "Slow deep cinematic heartbeat thumps, tense"}
+  ],
+  "music": {
+    "global": ["cinematic orchestral documentary score", "mysterious", "dark strings", "piano", "subtle pulses", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm", "drums kit", "comedy"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["dark ambient drone", "single low piano notes", "mysterious", "sparse"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["pizzicato strings ticking like a clock", "curious", "suspenseful", "soft pulses"]},
+      {"name": "Discovery", "key": "discovery", "styles": ["shimmering high strings", "wonder", "celesta", "slowly building"]},
+      {"name": "Twist", "key": "twist", "styles": ["tension rising", "staccato strings", "low brass swells", "intrigue"]},
+      {"name": "Build", "key": "suspense", "styles": ["epic build", "ostinato strings", "percussion growing", "crescendo", "ends suddenly"]},
+      {"name": "Reveal", "key": "revelation", "styles": ["triumphant warm orchestral swell", "emotional", "brass and choir pads", "majestic"]},
+      {"name": "Resolution", "key": "closing", "styles": ["gentle reflective piano and soft strings", "hopeful", "fade out"]}
+    ]
+  }
+}

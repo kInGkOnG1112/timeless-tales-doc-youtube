@@ -1,0 +1,119 @@
+{
+  "title": "The Invention That Changed the World",
+  "tail": 2.4,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Imagine discovering something so powerful",
+        "that the entire modern world",
+        "would eventually depend on it,",
+        "yet it began with a surprisingly simple experiment."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "More than 200 years ago,",
+        "scientists were fascinated by strange forces",
+        "they could observe but barely understand.",
+        "One experiment would challenge",
+        "everything they thought they knew."
+      ]
+    },
+    {
+      "id": "discovery",
+      "phrases": [
+        "A scientist noticed something unusual",
+        "while studying the effects of different materials.",
+        "By arranging simple objects in a particular way,",
+        "he discovered something",
+        "that could be produced again and again."
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "It wasn't a single flash",
+        "or a momentary spark.",
+        "It was something continuous.",
+        "For the first time, scientists had a practical way",
+        "to create a steady source of something",
+        "that could transform technology forever."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "The scientist was Alessandro Volta.",
+        "In 1800, he introduced the voltaic pile,",
+        "widely recognized as",
+        "the first true electric battery.",
+        "It produced a continuous flow",
+        "of electric current."
+      ]
+    },
+    {
+      "id": "impact",
+      "phrases": [
+        "That simple invention opened the door",
+        "to centuries of scientific discoveries",
+        "and helped shape the world",
+        "of modern technology."
+      ]
+    }
+  ],
+  "highlights": ["powerful", "entire", "modern", "simple", "experiment", "200", "strange", "forces", "challenge", "unusual", "materials", "arranging", "again", "continuous", "first", "steady", "forever", "alessandro", "volta", "1800", "voltaic", "pile", "battery", "current", "door", "centuries", "technology"],
+  "cues": {
+    "imagine": "imagine",
+    "powerful": "powerful",
+    "entire": "entire",
+    "depend": "depend",
+    "yet": "yet",
+    "simple1": "simple",
+    "experiment1": "experiment",
+    "more": "more",
+    "y200": "200",
+    "scientists1": "scientists",
+    "strange": "strange",
+    "observe": "observe",
+    "understand": "understand",
+    "one": {"word": "one", "afterScene": "mystery"},
+    "challenge": "challenge",
+    "knew": "knew",
+    "noticed": "noticed",
+    "unusual": "unusual",
+    "materials": "materials",
+    "arranging": "arranging",
+    "particular": "particular",
+    "discovered": "discovered",
+    "produced": "produced",
+    "again2": {"word": "again", "afterScene": "discovery"},
+    "flash": "flash",
+    "spark": "spark",
+    "continuous1": "continuous",
+    "first1": {"word": "first", "afterScene": "breakthrough"},
+    "practical": "practical",
+    "steady": "steady",
+    "transform": "transform",
+    "forever": "forever",
+    "alessandro": "alessandro",
+    "volta": "volta",
+    "y1800": "1800",
+    "voltaic": "voltaic",
+    "pile": "pile",
+    "widely": "widely",
+    "true": "true",
+    "battery": "battery",
+    "produced2": {"word": "produced", "afterScene": "reveal"},
+    "flow": "flow",
+    "current": "current",
+    "invention": "invention",
+    "door": "door",
+    "centuries": "centuries",
+    "discoveries": "discoveries",
+    "shape": "shape",
+    "technology2": {"word": "technology", "afterScene": "impact"}
+  }
+}

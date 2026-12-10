@@ -1,0 +1,156 @@
+{
+  "title": "The Search Engine That Changed Everything",
+  "tail": 2.4,
+  "sceneLead": 0.35,
+  "scenes": [
+    {
+      "id": "hook",
+      "phrases": [
+        "Every day, billions of people",
+        "type questions into one search box.",
+        "But there was a time when finding anything on the internet",
+        "felt like searching through an endless maze."
+      ]
+    },
+    {
+      "id": "mystery",
+      "phrases": [
+        "Back in the 1990s, the web was growing rapidly.",
+        "But finding useful information was difficult.",
+        "Search engines existed,",
+        "yet deciding which websites deserved to appear first",
+        "was a major challenge."
+      ]
+    },
+    {
+      "id": "idea",
+      "phrases": [
+        "Two university students believed there was a better way.",
+        "Instead of simply counting words on a webpage,",
+        "what if a website's importance could also be measured",
+        "by the links pointing to it?"
+      ]
+    },
+    {
+      "id": "breakthrough",
+      "phrases": [
+        "They developed a system",
+        "that analyzed relationships between websites.",
+        "It treated links like signals of importance,",
+        "helping organize the growing ocean of online information."
+      ]
+    },
+    {
+      "id": "rise",
+      "phrases": [
+        "What started as a university research project",
+        "became a company.",
+        "From a small operation, it grew into a service",
+        "that helped people find answers, discover businesses,",
+        "explore the world, and access information in seconds."
+      ]
+    },
+    {
+      "id": "reveal",
+      "phrases": [
+        "The company was Google.",
+        "Its founders were Larry Page and Sergey Brin.",
+        "Their search engine, originally known as BackRub,",
+        "helped transform how the world finds information online."
+      ]
+    },
+    {
+      "id": "closing",
+      "phrases": [
+        "Today, when we want to know almost anything,",
+        "we know exactly where to go.",
+        "One search box changed the way",
+        "humanity explores information."
+      ]
+    }
+  ],
+  "highlights": [
+    "billions",
+    "box",
+    "maze",
+    "1990s",
+    "difficult",
+    "first",
+    "challenge",
+    "better",
+    "importance",
+    "links",
+    "signals",
+    "ocean",
+    "company",
+    "seconds",
+    "google",
+    "larry",
+    "page",
+    "sergey",
+    "brin",
+    "backrub",
+    "transform",
+    "exactly",
+    "humanity"
+  ],
+  "cues": {
+    "billions": "billions",
+    "type": "type",
+    "box1": "box",
+    "time": "time",
+    "internet": "internet",
+    "maze": "maze",
+    "y1990s": "1990s",
+    "growing1": "growing",
+    "useful": "useful",
+    "difficult": "difficult",
+    "engines": "engines",
+    "existed": "existed",
+    "deciding": "deciding",
+    "first": "first",
+    "challenge": "challenge",
+    "students": "students",
+    "better": "better",
+    "counting": "counting",
+    "webpage": "webpage",
+    "importance1": "importance",
+    "measured": "measured",
+    "links1": "links",
+    "pointing": "pointing",
+    "developed": "developed",
+    "relationships": "relationships",
+    "links2": {"word": "links", "afterScene": "breakthrough"},
+    "signals": "signals",
+    "organize": "organize",
+    "ocean": "ocean",
+    "started": "started",
+    "research": "research",
+    "company1": {"word": "company", "afterScene": "rise"},
+    "small": "small",
+    "service": "service",
+    "answers": "answers",
+    "businesses": "businesses",
+    "explore1": {"word": "explore", "afterScene": "rise"},
+    "access": "access",
+    "seconds": "seconds",
+    "google": "google",
+    "founders": "founders",
+    "larry": "larry",
+    "sergey": "sergey",
+    "brin": "brin",
+    "originally": "originally",
+    "backrub": "backrub",
+    "transform": "transform",
+    "online2": {"word": "online", "afterScene": "reveal"},
+    "today": "today",
+    "anything2": {"word": "anything", "afterScene": "closing"},
+    "exactly": "exactly",
+    "go": "go",
+    "one3": {"word": "one", "afterScene": "closing"},
+    "changed": "changed",
+    "humanity": "humanity",
+    "explores": "explores",
+    "information4": {"word": "information", "afterScene": "closing"}
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sfx": [
+    {"id": "static", "seconds": 4, "influence": 0.6, "text": "Faint analog radio static and crackling interference fading in from silence, eerie, cinematic, no voices"},
+    {"id": "night-wind", "seconds": 12, "loop": true, "influence": 0.4, "text": "Lonely night wind over an empty open plain, soft distant gusts, crickets very faint, cinematic ambience, no voices"},
+    {"id": "electric-hum", "seconds": 4, "influence": 0.6, "text": "Low electrical hum of a charged copper wire, subtle buzzing and faint crackle"},
+    {"id": "horse-gallop", "seconds": 5, "influence": 0.6, "text": "Single horse galloping past on a dusty dirt road with a light wooden carriage rattling, 19th century, passes left to right"},
+    {"id": "town-ambience", "seconds": 10, "loop": true, "influence": 0.4, "text": "1800s small town street ambience, distant horse hooves, wagon wheels creaking, faint wind, no voices, no cars"},
+    {"id": "paper-seal", "seconds": 2.5, "influence": 0.7, "text": "Folding a paper letter, sliding it into an envelope, then pressing a wax seal stamp firmly, close up"},
+    {"id": "telegraph", "seconds": 4, "influence": 0.7, "text": "Old telegraph key tapping Morse code, crisp mechanical clicks of a sounder, rhythmic dots and dashes"},
+    {"id": "clock-tick", "seconds": 4, "influence": 0.6, "text": "Old pendulum clock ticking slowly and heavily, time passing, close up"},
+    {"id": "workshop-ambience", "seconds": 14, "loop": true, "influence": 0.4, "text": "Quiet 19th century workshop room tone, faint electrical buzz, soft creak of wooden floor, ticking clock far away, very subtle, no voices"},
+    {"id": "spark-1", "seconds": 1.5, "influence": 0.7, "text": "Sharp electric spark zap with crackle, short arc discharge, close up"},
+    {"id": "spark-2", "seconds": 2, "influence": 0.7, "text": "Electrical short circuit pop and fizzing sparks, small failed experiment"},
+    {"id": "wire-clip", "seconds": 1.2, "influence": 0.7, "text": "Metal crocodile clip snapping onto a copper wire terminal, small mechanical click"},
+    {"id": "pulse", "seconds": 3, "influence": 0.6, "text": "Single deep electrical pulse travelling along a wire, warm buzzing whoosh with a soft bass thump"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic suspense riser, rising strings and noise building to a peak, ends abruptly"},
+    {"id": "impact-1", "seconds": 3, "influence": 0.6, "text": "Massive cinematic trailer impact hit with deep sub boom and long reverb tail"},
+    {"id": "impact-2", "seconds": 3, "influence": 0.6, "text": "Orchestral cinematic hit, taiko and low brass stab with deep boom and reverb tail"},
+    {"id": "sub-drop", "seconds": 3, "influence": 0.6, "text": "Deep sub bass drop boom, cinematic, dark"},
+    {"id": "shimmer", "seconds": 3, "influence": 0.5, "text": "Bright warm golden light reveal shimmer, glassy sparkle swell, cinematic"},
+    {"id": "heartbeat", "seconds": 4, "influence": 0.6, "text": "Slow deep cinematic heartbeat thumps, tense"},
+    {"id": "digital-whoosh", "seconds": 1.6, "influence": 0.6, "text": "Modern clean digital transition whoosh with glitchy shimmer, futuristic interface swipe"},
+    {"id": "ui-chime", "seconds": 2, "influence": 0.6, "text": "Soft elegant modern smartphone notification chime, warm, single tone with gentle tail"}
+  ],
+  "music": {
+    "global": ["cinematic orchestral documentary score", "mysterious", "dark strings", "piano", "subtle electronic pulses", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm", "drum kit", "comedy"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["dark ambient drone", "single low piano notes", "mysterious", "sparse", "distant"]},
+      {"name": "Old World", "key": "oldworld", "styles": ["pizzicato strings ticking like a clock", "curious", "period feel", "soft pulses"]},
+      {"name": "Idea", "key": "idea", "styles": ["shimmering high strings", "wonder", "celesta", "slowly building"]},
+      {"name": "Struggle", "key": "struggle", "styles": ["tension rising", "driving staccato string ostinato", "low brass swells", "accelerating", "crescendo"]},
+      {"name": "Breakthrough", "key": "breakthrough", "styles": ["sudden hush", "suspended high string note", "heartbeat-like low pulse", "very sparse", "holding breath"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["triumphant warm orchestral swell", "emotional", "brass and choir pads", "majestic"]},
+      {"name": "Resolution", "key": "closing", "styles": ["hopeful modern piano and soft strings", "warm", "gentle fade out"]}
+    ]
+  }
+}

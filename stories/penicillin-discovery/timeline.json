@@ -1,0 +1,1332 @@
+{
+  "mode": "stt",
+  "fps": 30,
+  "voiceoverFile": "voiceover.mp3",
+  "voDuration": 67.08,
+  "duration": 68.68,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 8.67
+    },
+    {
+      "id": "mystery",
+      "start": 8.67,
+      "end": 18.31
+    },
+    {
+      "id": "discovery",
+      "start": 18.31,
+      "end": 28.75
+    },
+    {
+      "id": "twist",
+      "start": 28.75,
+      "end": 39.91
+    },
+    {
+      "id": "suspense",
+      "start": 39.91,
+      "end": 52.49
+    },
+    {
+      "id": "revelation",
+      "start": 52.49,
+      "end": 61.79
+    },
+    {
+      "id": "closing",
+      "start": 61.79,
+      "end": 68.68
+    }
+  ],
+  "phrases": [
+    {
+      "text": "One tiny accident...",
+      "scene": 0,
+      "start": 0.22,
+      "end": 1.8
+    },
+    {
+      "text": "would eventually save millions of lives.",
+      "scene": 0,
+      "start": 2.16,
+      "end": 4.6
+    },
+    {
+      "text": "But at first,",
+      "scene": 0,
+      "start": 5.2,
+      "end": 5.9
+    },
+    {
+      "text": "it looked like a ruined experiment.",
+      "scene": 0,
+      "start": 6.24,
+      "end": 8.08
+    },
+    {
+      "text": "Back in 1928, a scientist returned to his laboratory and noticed something strange.",
+      "scene": 1,
+      "start": 9.02,
+      "end": 14.96
+    },
+    {
+      "text": "One of his experiments had been contaminated.",
+      "scene": 1,
+      "start": 15.66,
+      "end": 18
+    },
+    {
+      "text": "Growing inside a laboratory dish was a strange mold.",
+      "scene": 2,
+      "start": 18.66,
+      "end": 22.2
+    },
+    {
+      "text": "But something unusual was happening around it.",
+      "scene": 2,
+      "start": 22.78,
+      "end": 25.1
+    },
+    {
+      "text": "The bacteria nearby were disappearing.",
+      "scene": 2,
+      "start": 25.68,
+      "end": 28.32
+    },
+    {
+      "text": "Most people would have thrown the experiment away.",
+      "scene": 3,
+      "start": 29.1,
+      "end": 31.3
+    },
+    {
+      "text": "But this scientist looked closer.",
+      "scene": 3,
+      "start": 31.88,
+      "end": 33.74
+    },
+    {
+      "text": "He realized the mold was producing something that could stop certain bacteria from growing.",
+      "scene": 3,
+      "start": 34.38,
+      "end": 39.56
+    },
+    {
+      "text": "What seemed like a laboratory mistake opened the door to one of the most important medical breakthroughs in history.",
+      "scene": 4,
+      "start": 40.26,
+      "end": 46.64
+    },
+    {
+      "text": "Yet turning that discovery into a usable medicine would take years of further work.",
+      "scene": 4,
+      "start": 47.28,
+      "end": 52.04
+    },
+    {
+      "text": "The scientist was Alexander Fleming.",
+      "scene": 5,
+      "start": 52.84,
+      "end": 55.1
+    },
+    {
+      "text": "And the discovery?",
+      "scene": 5,
+      "start": 55.68,
+      "end": 56.46
+    },
+    {
+      "text": "Penicillin.",
+      "scene": 5,
+      "start": 57.1,
+      "end": 57.76
+    },
+    {
+      "text": "A breakthrough that helped transform modern medicine.",
+      "scene": 5,
+      "start": 58.36,
+      "end": 61.2
+    },
+    {
+      "text": "Sometimes, history changes when someone notices what others overlook.",
+      "scene": 6,
+      "start": 62.14,
+      "end": 66.9
+    }
+  ],
+  "words": [
+    {
+      "text": "One",
+      "start": 0.22,
+      "end": 0.44,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "tiny",
+      "start": 0.66,
+      "end": 1.16,
+      "phrase": 0,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "accident...",
+      "start": 1.28,
+      "end": 1.8,
+      "phrase": 0,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "would",
+      "start": 2.16,
+      "end": 2.28,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "eventually",
+      "start": 2.32,
+      "end": 2.9,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "save",
+      "start": 3,
+      "end": 3.28,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "millions",
+      "start": 3.46,
+      "end": 3.92,
+      "phrase": 1,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "of",
+      "start": 3.98,
+      "end": 4.059,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "lives.",
+      "start": 4.12,
+      "end": 4.6,
+      "phrase": 1,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "But",
+      "start": 5.2,
+      "end": 5.28,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "at",
+      "start": 5.32,
+      "end": 5.42,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "first,",
+      "start": 5.52,
+      "end": 5.9,
+      "phrase": 2,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "it",
+      "start": 6.24,
+      "end": 6.36,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "looked",
+      "start": 6.42,
+      "end": 6.6,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "like",
+      "start": 6.64,
+      "end": 6.78,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 6.86,
+      "end": 6.96,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "ruined",
+      "start": 7.06,
+      "end": 7.36,
+      "phrase": 3,
+      "scene": 0,
+      "hl": true
+    },
+    {
+      "text": "experiment.",
+      "start": 7.42,
+      "end": 8.08,
+      "phrase": 3,
+      "scene": 0,
+      "hl": false
+    },
+    {
+      "text": "Back",
+      "start": 9.02,
+      "end": 9.2,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "in",
+      "start": 9.24,
+      "end": 9.34,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "1928,",
+      "start": 9.4,
+      "end": 10.42,
+      "phrase": 4,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "a",
+      "start": 10.86,
+      "end": 10.9,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "scientist",
+      "start": 10.98,
+      "end": 11.46,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "returned",
+      "start": 11.54,
+      "end": 11.94,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 11.98,
+      "end": 12.06,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "his",
+      "start": 12.1,
+      "end": 12.22,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "laboratory",
+      "start": 12.28,
+      "end": 12.96,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "and",
+      "start": 13.2,
+      "end": 13.32,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "noticed",
+      "start": 13.4,
+      "end": 13.8,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "something",
+      "start": 13.88,
+      "end": 14.24,
+      "phrase": 4,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "strange.",
+      "start": 14.36,
+      "end": 14.96,
+      "phrase": 4,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "One",
+      "start": 15.66,
+      "end": 15.76,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 15.8,
+      "end": 15.86,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "his",
+      "start": 15.9,
+      "end": 16,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "experiments",
+      "start": 16.059,
+      "end": 16.76,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "had",
+      "start": 16.8,
+      "end": 16.9,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "been",
+      "start": 16.94,
+      "end": 17.1,
+      "phrase": 5,
+      "scene": 1,
+      "hl": false
+    },
+    {
+      "text": "contaminated.",
+      "start": 17.16,
+      "end": 18,
+      "phrase": 5,
+      "scene": 1,
+      "hl": true
+    },
+    {
+      "text": "Growing",
+      "start": 18.66,
+      "end": 18.98,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "inside",
+      "start": 19.04,
+      "end": 19.44,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 19.5,
+      "end": 19.54,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "laboratory",
+      "start": 19.6,
+      "end": 20.22,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "dish",
+      "start": 20.28,
+      "end": 20.68,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 20.74,
+      "end": 20.84,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 20.9,
+      "end": 20.96,
+      "phrase": 6,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "strange",
+      "start": 21.1,
+      "end": 21.6,
+      "phrase": 6,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "mold.",
+      "start": 21.72,
+      "end": 22.2,
+      "phrase": 6,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "But",
+      "start": 22.78,
+      "end": 22.9,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "something",
+      "start": 22.96,
+      "end": 23.24,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "unusual",
+      "start": 23.3,
+      "end": 23.94,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 23.98,
+      "end": 24.1,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "happening",
+      "start": 24.16,
+      "end": 24.5,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "around",
+      "start": 24.58,
+      "end": 24.92,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "it.",
+      "start": 24.98,
+      "end": 25.1,
+      "phrase": 7,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "The",
+      "start": 25.68,
+      "end": 25.76,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "bacteria",
+      "start": 25.8,
+      "end": 26.44,
+      "phrase": 8,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "nearby",
+      "start": 26.52,
+      "end": 27.34,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "were",
+      "start": 27.38,
+      "end": 27.52,
+      "phrase": 8,
+      "scene": 2,
+      "hl": false
+    },
+    {
+      "text": "disappearing.",
+      "start": 27.58,
+      "end": 28.32,
+      "phrase": 8,
+      "scene": 2,
+      "hl": true
+    },
+    {
+      "text": "Most",
+      "start": 29.1,
+      "end": 29.3,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "people",
+      "start": 29.36,
+      "end": 29.66,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "would",
+      "start": 29.7,
+      "end": 29.8,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "have",
+      "start": 29.82,
+      "end": 29.9,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "thrown",
+      "start": 29.94,
+      "end": 30.2,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 30.22,
+      "end": 30.3,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "experiment",
+      "start": 30.36,
+      "end": 30.86,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "away.",
+      "start": 30.94,
+      "end": 31.3,
+      "phrase": 9,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "But",
+      "start": 31.88,
+      "end": 32.02,
+      "phrase": 10,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "this",
+      "start": 32.08,
+      "end": 32.24,
+      "phrase": 10,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "scientist",
+      "start": 32.299,
+      "end": 32.86,
+      "phrase": 10,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "looked",
+      "start": 32.92,
+      "end": 33.16,
+      "phrase": 10,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "closer.",
+      "start": 33.24,
+      "end": 33.74,
+      "phrase": 10,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "He",
+      "start": 34.38,
+      "end": 34.5,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "realized",
+      "start": 34.58,
+      "end": 35.14,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 35.18,
+      "end": 35.3,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "mold",
+      "start": 35.4,
+      "end": 35.76,
+      "phrase": 11,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "was",
+      "start": 35.8,
+      "end": 35.92,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "producing",
+      "start": 35.98,
+      "end": 36.52,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "something",
+      "start": 36.6,
+      "end": 36.94,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 36.98,
+      "end": 37.1,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "could",
+      "start": 37.14,
+      "end": 37.32,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "stop",
+      "start": 37.48,
+      "end": 37.82,
+      "phrase": 11,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "certain",
+      "start": 37.9,
+      "end": 38.22,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "bacteria",
+      "start": 38.28,
+      "end": 38.86,
+      "phrase": 11,
+      "scene": 3,
+      "hl": true
+    },
+    {
+      "text": "from",
+      "start": 38.92,
+      "end": 39.08,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "growing.",
+      "start": 39.16,
+      "end": 39.56,
+      "phrase": 11,
+      "scene": 3,
+      "hl": false
+    },
+    {
+      "text": "What",
+      "start": 40.26,
+      "end": 40.4,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "seemed",
+      "start": 40.5,
+      "end": 40.76,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "like",
+      "start": 40.8,
+      "end": 40.92,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 40.98,
+      "end": 41.04,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "laboratory",
+      "start": 41.1,
+      "end": 41.66,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "mistake",
+      "start": 41.72,
+      "end": 42.6,
+      "phrase": 12,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "opened",
+      "start": 42.72,
+      "end": 42.98,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 43.02,
+      "end": 43.1,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "door",
+      "start": 43.16,
+      "end": 43.4,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "to",
+      "start": 43.46,
+      "end": 43.54,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "one",
+      "start": 43.6,
+      "end": 43.68,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "of",
+      "start": 43.72,
+      "end": 43.78,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 43.82,
+      "end": 43.88,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "most",
+      "start": 43.92,
+      "end": 44.12,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "important",
+      "start": 44.18,
+      "end": 44.8,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "medical",
+      "start": 44.86,
+      "end": 45.2,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "breakthroughs",
+      "start": 45.26,
+      "end": 45.88,
+      "phrase": 12,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "in",
+      "start": 45.96,
+      "end": 46.06,
+      "phrase": 12,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "history.",
+      "start": 46.14,
+      "end": 46.64,
+      "phrase": 12,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "Yet",
+      "start": 47.28,
+      "end": 47.44,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "turning",
+      "start": 47.52,
+      "end": 47.82,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 47.86,
+      "end": 47.98,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "discovery",
+      "start": 48.02,
+      "end": 48.58,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "into",
+      "start": 48.66,
+      "end": 48.84,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "a",
+      "start": 48.92,
+      "end": 48.98,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "usable",
+      "start": 49.08,
+      "end": 49.44,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "medicine",
+      "start": 49.52,
+      "end": 50.16,
+      "phrase": 13,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "would",
+      "start": 50.22,
+      "end": 50.34,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "take",
+      "start": 50.4,
+      "end": 50.68,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "years",
+      "start": 50.78,
+      "end": 51.16,
+      "phrase": 13,
+      "scene": 4,
+      "hl": true
+    },
+    {
+      "text": "of",
+      "start": 51.22,
+      "end": 51.3,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "further",
+      "start": 51.38,
+      "end": 51.68,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "work.",
+      "start": 51.76,
+      "end": 52.04,
+      "phrase": 13,
+      "scene": 4,
+      "hl": false
+    },
+    {
+      "text": "The",
+      "start": 52.84,
+      "end": 52.94,
+      "phrase": 14,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "scientist",
+      "start": 53,
+      "end": 53.68,
+      "phrase": 14,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "was",
+      "start": 53.76,
+      "end": 53.92,
+      "phrase": 14,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Alexander",
+      "start": 54.02,
+      "end": 54.62,
+      "phrase": 14,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Fleming.",
+      "start": 54.7,
+      "end": 55.1,
+      "phrase": 14,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "And",
+      "start": 55.68,
+      "end": 55.76,
+      "phrase": 15,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "the",
+      "start": 55.8,
+      "end": 55.88,
+      "phrase": 15,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "discovery?",
+      "start": 55.92,
+      "end": 56.46,
+      "phrase": 15,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "Penicillin.",
+      "start": 57.1,
+      "end": 57.76,
+      "phrase": 16,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "A",
+      "start": 58.36,
+      "end": 58.46,
+      "phrase": 17,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "breakthrough",
+      "start": 58.52,
+      "end": 59.02,
+      "phrase": 17,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "that",
+      "start": 59.08,
+      "end": 59.2,
+      "phrase": 17,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "helped",
+      "start": 59.24,
+      "end": 59.48,
+      "phrase": 17,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "transform",
+      "start": 59.56,
+      "end": 60.32,
+      "phrase": 17,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "modern",
+      "start": 60.38,
+      "end": 60.68,
+      "phrase": 17,
+      "scene": 5,
+      "hl": false
+    },
+    {
+      "text": "medicine.",
+      "start": 60.74,
+      "end": 61.2,
+      "phrase": 17,
+      "scene": 5,
+      "hl": true
+    },
+    {
+      "text": "Sometimes,",
+      "start": 62.14,
+      "end": 63.02,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "history",
+      "start": 63.1,
+      "end": 63.54,
+      "phrase": 18,
+      "scene": 6,
+      "hl": true
+    },
+    {
+      "text": "changes",
+      "start": 63.64,
+      "end": 64.239,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "when",
+      "start": 64.28,
+      "end": 64.459,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "someone",
+      "start": 64.54,
+      "end": 64.879,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "notices",
+      "start": 64.94,
+      "end": 65.5,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "what",
+      "start": 65.56,
+      "end": 65.74,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "others",
+      "start": 65.86,
+      "end": 66.26,
+      "phrase": 18,
+      "scene": 6,
+      "hl": false
+    },
+    {
+      "text": "overlook.",
+      "start": 66.36,
+      "end": 66.9,
+      "phrase": 18,
+      "scene": 6,
+      "hl": true
+    }
+  ],
+  "cues": {
+    "year": 9.4,
+    "contaminated": 17.16,
+    "mold": 21.72,
+    "unusual": 23.3,
+    "disappearing": 27.58,
+    "thrown": 29.94,
+    "closer": 33.24,
+    "realized": 34.58,
+    "mistake": 41.72,
+    "yet": 47.28,
+    "medicine": 49.52,
+    "alexander": 54.02,
+    "discoveryQ": 55.92,
+    "penicillin": 57.1,
+    "breakthrough": 58.52,
+    "sometimes": 62.14
+  }
+}

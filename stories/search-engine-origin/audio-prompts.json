@@ -1,0 +1,43 @@
+{
+  "sfx": [
+    {"id": "crt-on", "seconds": 2, "influence": 0.6, "text": "Old CRT computer monitor switching on, high pitched whine and soft electric thump, vintage 1990s"},
+    {"id": "typing", "seconds": 3, "influence": 0.7, "text": "Fast typing on a modern laptop keyboard, soft crisp key clicks, close up"},
+    {"id": "typing-retro", "seconds": 3, "influence": 0.7, "text": "Typing on a heavy 1990s mechanical beige computer keyboard, clacky keys, close up"},
+    {"id": "modem", "seconds": 4, "influence": 0.5, "text": "1990s dial-up modem connecting, screeching handshake tones, short"},
+    {"id": "page-load", "seconds": 1.2, "influence": 0.6, "text": "Small retro computer click and soft electronic blip, old web page finishing loading"},
+    {"id": "window-pops", "seconds": 2.5, "influence": 0.6, "text": "Rapid series of small retro computer window pop sounds, chaotic, overlapping clicks and blips"},
+    {"id": "link-ping", "seconds": 1, "influence": 0.6, "text": "Soft clean digital connection ping, a node linking up, small glassy electronic tone"},
+    {"id": "data-flow", "seconds": 3, "influence": 0.6, "text": "Stream of soft digital data pulses flowing through a network, gentle electronic chirps"},
+    {"id": "reorder", "seconds": 1.5, "influence": 0.6, "text": "Satisfying user interface items snapping into place in order, clean digital clicks cascade"},
+    {"id": "glitch", "seconds": 1.2, "influence": 0.6, "text": "Short digital glitch stutter rewinding in time, crisp electronic interference, cinematic transition"},
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish, trailer style"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "digital-whoosh", "seconds": 1.6, "influence": 0.6, "text": "Modern clean digital transition whoosh with glitchy shimmer"},
+    {"id": "riser", "seconds": 6, "influence": 0.5, "text": "Tense cinematic riser building to a peak, rising synth and strings, ends abruptly"},
+    {"id": "impact-1", "seconds": 2.5, "influence": 0.6, "text": "Huge deep cinematic impact hit with a bright shimmering ring, trailer boom, long tail"},
+    {"id": "impact-2", "seconds": 2, "influence": 0.6, "text": "Deep punchy cinematic boom hit, short tail"},
+    {"id": "sub-drop", "seconds": 2.5, "influence": 0.6, "text": "Deep cinematic sub bass drop, trailer braam tail"},
+    {"id": "shimmer", "seconds": 2, "influence": 0.6, "text": "Bright magical digital shimmer, sparkling, uplifting"},
+    {"id": "camera-shutter", "seconds": 1, "influence": 0.7, "text": "Single vintage film camera shutter click"},
+    {"id": "door-roll", "seconds": 2.5, "influence": 0.6, "text": "Metal garage roll-up door opening, rattling, short"},
+    {"id": "pop", "seconds": 0.8, "influence": 0.6, "text": "Soft bubbly user interface pop, friendly"},
+    {"id": "caret-tick", "seconds": 0.6, "influence": 0.6, "text": "Tiny soft digital tick, a cursor blink, minimal"},
+    {"id": "lab-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "1990s university computer lab room tone, fluorescent light hum, distant computer fans, quiet keyboard clicks, no voices"},
+    {"id": "server-room", "seconds": 14, "loop": true, "influence": 0.4, "text": "Server room ambience, steady fan hum and hard drive whirr, low, no voices"},
+    {"id": "night-campus", "seconds": 14, "loop": true, "influence": 0.4, "text": "Quiet night outdoors on a university campus, crickets, faint breeze through palm trees, distant traffic, no voices"},
+    {"id": "city-day", "seconds": 14, "loop": true, "influence": 0.4, "text": "Soft modern city daytime ambience, distant traffic and birds, airy, no voices"}
+  ],
+  "music": {
+    "global": ["cinematic technology documentary score", "electronic pads", "subtle strings", "warm piano", "high quality film score"],
+    "negative": ["vocals", "lyrics", "singing", "edm drop", "comedy", "aggressive"],
+    "sections": [
+      {"name": "Hook", "key": "hook", "styles": ["mysterious electronic", "pulsing low synth", "curious", "sparse", "tense"]},
+      {"name": "Mystery", "key": "mystery", "styles": ["nostalgic 1990s synth", "uneasy", "ticking arpeggio", "searching"]},
+      {"name": "Idea", "key": "idea", "styles": ["curious piano motif", "intrigue", "slowly building", "hopeful hint"]},
+      {"name": "Breakthrough", "key": "breakthrough", "styles": ["driving electronic pulse", "rising", "rhythmic", "building energy"]},
+      {"name": "Rise", "key": "rise", "styles": ["energetic", "uplifting", "soaring strings", "light percussion", "momentum", "building to a peak"]},
+      {"name": "Reveal", "key": "reveal", "styles": ["powerful cinematic swell", "triumphant", "warm brass and strings", "awe"]},
+      {"name": "Closing", "key": "closing", "styles": ["inspiring", "warm", "uplifting", "gentle resolution", "slow fade out"]}
+    ]
+  }
+}

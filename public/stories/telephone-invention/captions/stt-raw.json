@@ -1,0 +1,2074 @@
+{
+  "language_code": "eng",
+  "language_probability": 1,
+  "text": "Imagine being able to speak to someone hundreds of miles away without ever seeing them. Before this invention, that sounded almost impossible. In the 1800s, messages traveled through letters, messengers, and coded signals. Communication across long distances could take hours, days, or even weeks. But one inventor believed something extraordinary. What if the human voice itself could travel through a wire? The idea sounded unrealistic. Turning sound into electrical signals was incredibly difficult. But after countless experiments, a breakthrough finally happened. Then came a moment that would change history. A simple message traveled through a wire, and another person heard it from somewhere else. The inventor was Alexander Graham Bell, and the invention was the telephone. In 1876, his famous experiment helped launch a revolution in communication. Today, we carry that revolution in our pockets. Sometimes, the biggest changes begin with a voice that refuses to stay silent.",
+  "words": [
+    {
+      "text": "Imagine",
+      "start": 0.12,
+      "end": 0.58,
+      "type": "word",
+      "logprob": -0.00015472168161068112
+    },
+    {
+      "text": " ",
+      "start": 0.58,
+      "end": 0.64,
+      "type": "spacing",
+      "logprob": -0.000012278481335670222
+    },
+    {
+      "text": "being",
+      "start": 0.64,
+      "end": 0.86,
+      "type": "word",
+      "logprob": -0.000012278481335670222
+    },
+    {
+      "text": " ",
+      "start": 0.86,
+      "end": 0.96,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-7
+    },
+    {
+      "text": "able",
+      "start": 0.96,
+      "end": 1.12,
+      "type": "word",
+      "logprob": -8.344646857949556e-7
+    },
+    {
+      "text": " ",
+      "start": 1.12,
+      "end": 1.16,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "to",
+      "start": 1.16,
+      "end": 1.28,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 1.28,
+      "end": 1.42,
+      "type": "spacing",
+      "logprob": -0.00010525626566959545
+    },
+    {
+      "text": "speak",
+      "start": 1.42,
+      "end": 1.62,
+      "type": "word",
+      "logprob": -0.00010525626566959545
+    },
+    {
+      "text": " ",
+      "start": 1.62,
+      "end": 1.68,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "to",
+      "start": 1.68,
+      "end": 1.78,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 1.78,
+      "end": 1.86,
+      "type": "spacing",
+      "logprob": -0.000021815061700181104
+    },
+    {
+      "text": "someone",
+      "start": 1.86,
+      "end": 2.24,
+      "type": "word",
+      "logprob": -0.000021815061700181104
+    },
+    {
+      "text": " ",
+      "start": 2.24,
+      "end": 2.36,
+      "type": "spacing",
+      "logprob": -0.00039569655200466514
+    },
+    {
+      "text": "hundreds",
+      "start": 2.36,
+      "end": 2.8,
+      "type": "word",
+      "logprob": -0.00039569655200466514
+    },
+    {
+      "text": " ",
+      "start": 2.8,
+      "end": 2.84,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "of",
+      "start": 2.84,
+      "end": 2.92,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 2.92,
+      "end": 3,
+      "type": "spacing",
+      "logprob": -0.000009775113539944869
+    },
+    {
+      "text": "miles",
+      "start": 3,
+      "end": 3.32,
+      "type": "word",
+      "logprob": -0.000009775113539944869
+    },
+    {
+      "text": " ",
+      "start": 3.32,
+      "end": 3.4,
+      "type": "spacing",
+      "logprob": -0.000003576272320060525
+    },
+    {
+      "text": "away",
+      "start": 3.4,
+      "end": 3.8,
+      "type": "word",
+      "logprob": -0.000003576272320060525
+    },
+    {
+      "text": " ",
+      "start": 3.8,
+      "end": 3.8,
+      "type": "spacing",
+      "logprob": -0.0025207193102687597
+    },
+    {
+      "text": "without",
+      "start": 4.44,
+      "end": 4.78,
+      "type": "word",
+      "logprob": -0.0025207193102687597
+    },
+    {
+      "text": " ",
+      "start": 4.78,
+      "end": 4.86,
+      "type": "spacing",
+      "logprob": -0.000005245195097813848
+    },
+    {
+      "text": "ever",
+      "start": 4.86,
+      "end": 5.08,
+      "type": "word",
+      "logprob": -0.000005245195097813848
+    },
+    {
+      "text": " ",
+      "start": 5.08,
+      "end": 5.18,
+      "type": "spacing",
+      "logprob": -0.000007986990567587782
+    },
+    {
+      "text": "seeing",
+      "start": 5.18,
+      "end": 5.5,
+      "type": "word",
+      "logprob": -0.000007986990567587782
+    },
+    {
+      "text": " ",
+      "start": 5.5,
+      "end": 5.56,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": "them.",
+      "start": 5.56,
+      "end": 5.76,
+      "type": "word",
+      "logprob": -0.000002479543945810292
+    },
+    {
+      "text": " ",
+      "start": 5.76,
+      "end": 5.76,
+      "type": "spacing",
+      "logprob": -0.00001168244216387393
+    },
+    {
+      "text": "Before",
+      "start": 6.3,
+      "end": 6.62,
+      "type": "word",
+      "logprob": -0.00001168244216387393
+    },
+    {
+      "text": " ",
+      "start": 6.62,
+      "end": 6.68,
+      "type": "spacing",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": "this",
+      "start": 6.68,
+      "end": 6.82,
+      "type": "word",
+      "logprob": -0.0000011920922133867862
+    },
+    {
+      "text": " ",
+      "start": 6.82,
+      "end": 6.88,
+      "type": "spacing",
+      "logprob": -0.00015054999676067382
+    },
+    {
+      "text": "invention,",
+      "start": 6.88,
+      "end": 7.36,
+      "type": "word",
+      "logprob": -0.00013582878254965182
+    },
+    {
+      "text": " ",
+      "start": 7.36,
+      "end": 7.66,
+      "type": "spacing",
+      "logprob": -0.0000036954811548639555
+    },
+    {
+      "text": "that",
+      "start": 7.66,
+      "end": 7.82,
+      "type": "word",
+      "logprob": -0.0000036954811548639555
+    },
+    {
+      "text": " ",
+      "start": 7.82,
+      "end": 7.9,
+      "type": "spacing",
+      "logprob": -0.00001549708758830093
+    },
+    {
+      "text": "sounded",
+      "start": 7.9,
+      "end": 8.2,
+      "type": "word",
+      "logprob": -0.00001549708758830093
+    },
+    {
+      "text": " ",
+      "start": 8.2,
+      "end": 8.26,
+      "type": "spacing",
+      "logprob": -0.000021219027985353023
+    },
+    {
+      "text": "almost",
+      "start": 8.26,
+      "end": 8.54,
+      "type": "word",
+      "logprob": -0.000021219027985353023
+    },
+    {
+      "text": " ",
+      "start": 8.54,
+      "end": 8.6,
+      "type": "spacing",
+      "logprob": -0.0001234931987710297
+    },
+    {
+      "text": "impossible.",
+      "start": 8.6,
+      "end": 9.3,
+      "type": "word",
+      "logprob": -0.00011243993950219274
+    },
+    {
+      "text": " ",
+      "start": 9.3,
+      "end": 9.3,
+      "type": "spacing",
+      "logprob": -0.000002861018856492592
+    },
+    {
+      "text": "In",
+      "start": 9.92,
+      "end": 9.98,
+      "type": "word",
+      "logprob": -0.000002861018856492592
+    },
+    {
+      "text": " ",
+      "start": 9.98,
+      "end": 10.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 10.02,
+      "end": 10.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 10.1,
+      "end": 10.14,
+      "type": "spacing",
+      "logprob": -0.0000027418097943154862
+    },
+    {
+      "text": "1800s,",
+      "start": 10.14,
+      "end": 11.08,
+      "type": "word",
+      "logprob": -0.00000830485314888089
+    },
+    {
+      "text": " ",
+      "start": 11.08,
+      "end": 11.4,
+      "type": "spacing",
+      "logprob": -0.00004029192859889008
+    },
+    {
+      "text": "messages",
+      "start": 11.4,
+      "end": 11.86,
+      "type": "word",
+      "logprob": -0.00004029192859889008
+    },
+    {
+      "text": " ",
+      "start": 11.86,
+      "end": 11.94,
+      "type": "spacing",
+      "logprob": -0.00011729506513802335
+    },
+    {
+      "text": "traveled",
+      "start": 11.94,
+      "end": 12.3,
+      "type": "word",
+      "logprob": -0.00011729506513802335
+    },
+    {
+      "text": " ",
+      "start": 12.3,
+      "end": 12.34,
+      "type": "spacing",
+      "logprob": -0.000017881233361549675
+    },
+    {
+      "text": "through",
+      "start": 12.34,
+      "end": 12.58,
+      "type": "word",
+      "logprob": -0.000017881233361549675
+    },
+    {
+      "text": " ",
+      "start": 12.58,
+      "end": 12.64,
+      "type": "spacing",
+      "logprob": -0.000051020273531321436
+    },
+    {
+      "text": "letters,",
+      "start": 12.64,
+      "end": 13.08,
+      "type": "word",
+      "logprob": -0.00004470234397047079
+    },
+    {
+      "text": " ",
+      "start": 13.08,
+      "end": 13.34,
+      "type": "spacing",
+      "logprob": -0.0001532914029667154
+    },
+    {
+      "text": "messengers,",
+      "start": 13.34,
+      "end": 13.94,
+      "type": "word",
+      "logprob": -0.000163259558824145
+    },
+    {
+      "text": " ",
+      "start": 13.94,
+      "end": 14.08,
+      "type": "spacing",
+      "logprob": -0.0000019073468138230965
+    },
+    {
+      "text": "and",
+      "start": 14.08,
+      "end": 14.22,
+      "type": "word",
+      "logprob": -0.0000019073468138230965
+    },
+    {
+      "text": " ",
+      "start": 14.22,
+      "end": 14.3,
+      "type": "spacing",
+      "logprob": -0.0003543464408721775
+    },
+    {
+      "text": "coded",
+      "start": 14.3,
+      "end": 14.66,
+      "type": "word",
+      "logprob": -0.0003543464408721775
+    },
+    {
+      "text": " ",
+      "start": 14.66,
+      "end": 14.76,
+      "type": "spacing",
+      "logprob": -0.00002312633478140924
+    },
+    {
+      "text": "signals.",
+      "start": 14.76,
+      "end": 15.24,
+      "type": "word",
+      "logprob": -0.000020444159019916697
+    },
+    {
+      "text": " ",
+      "start": 15.24,
+      "end": 15.24,
+      "type": "spacing",
+      "logprob": -0.0005838358192704618
+    },
+    {
+      "text": "Communication",
+      "start": 15.88,
+      "end": 16.58,
+      "type": "word",
+      "logprob": -0.0005838358192704618
+    },
+    {
+      "text": " ",
+      "start": 16.58,
+      "end": 16.64,
+      "type": "spacing",
+      "logprob": -0.0000058412379075889476
+    },
+    {
+      "text": "across",
+      "start": 16.64,
+      "end": 17.02,
+      "type": "word",
+      "logprob": -0.0000058412379075889476
+    },
+    {
+      "text": " ",
+      "start": 17.02,
+      "end": 17.1,
+      "type": "spacing",
+      "logprob": -0.00005769562994828448
+    },
+    {
+      "text": "long",
+      "start": 17.1,
+      "end": 17.34,
+      "type": "word",
+      "logprob": -0.00005769562994828448
+    },
+    {
+      "text": " ",
+      "start": 17.34,
+      "end": 17.38,
+      "type": "spacing",
+      "logprob": -0.000030874729418428615
+    },
+    {
+      "text": "distances",
+      "start": 17.38,
+      "end": 17.98,
+      "type": "word",
+      "logprob": -0.000030874729418428615
+    },
+    {
+      "text": " ",
+      "start": 17.98,
+      "end": 18.02,
+      "type": "spacing",
+      "logprob": -0.000005602820692729438
+    },
+    {
+      "text": "could",
+      "start": 18.02,
+      "end": 18.16,
+      "type": "word",
+      "logprob": -0.000005602820692729438
+    },
+    {
+      "text": " ",
+      "start": 18.16,
+      "end": 18.22,
+      "type": "spacing",
+      "logprob": -0.000010251946150674485
+    },
+    {
+      "text": "take",
+      "start": 18.22,
+      "end": 18.46,
+      "type": "word",
+      "logprob": -0.000010251946150674485
+    },
+    {
+      "text": " ",
+      "start": 18.46,
+      "end": 18.56,
+      "type": "spacing",
+      "logprob": -0.0000213382354559144
+    },
+    {
+      "text": "hours,",
+      "start": 18.56,
+      "end": 19,
+      "type": "word",
+      "logprob": -0.000017821599305041975
+    },
+    {
+      "text": " ",
+      "start": 19,
+      "end": 19.28,
+      "type": "spacing",
+      "logprob": -0.00002312633478140924
+    },
+    {
+      "text": "days,",
+      "start": 19.28,
+      "end": 19.72,
+      "type": "word",
+      "logprob": -0.000024270714129670522
+    },
+    {
+      "text": " ",
+      "start": 19.72,
+      "end": 19.92,
+      "type": "spacing",
+      "logprob": -0.000004172316494077677
+    },
+    {
+      "text": "or",
+      "start": 19.92,
+      "end": 20,
+      "type": "word",
+      "logprob": -0.000004172316494077677
+    },
+    {
+      "text": " ",
+      "start": 20,
+      "end": 20.08,
+      "type": "spacing",
+      "logprob": -0.000025033637939486653
+    },
+    {
+      "text": "even",
+      "start": 20.08,
+      "end": 20.3,
+      "type": "word",
+      "logprob": -0.000025033637939486653
+    },
+    {
+      "text": " ",
+      "start": 20.3,
+      "end": 20.38,
+      "type": "spacing",
+      "logprob": -0.00002038458114839159
+    },
+    {
+      "text": "weeks.",
+      "start": 20.38,
+      "end": 20.78,
+      "type": "word",
+      "logprob": -0.006359690006623471
+    },
+    {
+      "text": " ",
+      "start": 20.78,
+      "end": 20.78,
+      "type": "spacing",
+      "logprob": -0.000002264974000354414
+    },
+    {
+      "text": "But",
+      "start": 21.4,
+      "end": 21.58,
+      "type": "word",
+      "logprob": -0.000002264974000354414
+    },
+    {
+      "text": " ",
+      "start": 21.58,
+      "end": 21.72,
+      "type": "spacing",
+      "logprob": -0.000007629365427419543
+    },
+    {
+      "text": "one",
+      "start": 21.72,
+      "end": 21.84,
+      "type": "word",
+      "logprob": -0.000007629365427419543
+    },
+    {
+      "text": " ",
+      "start": 21.84,
+      "end": 21.9,
+      "type": "spacing",
+      "logprob": -0.00011836781777674332
+    },
+    {
+      "text": "inventor",
+      "start": 21.9,
+      "end": 22.36,
+      "type": "word",
+      "logprob": -0.00011836781777674332
+    },
+    {
+      "text": " ",
+      "start": 22.36,
+      "end": 22.42,
+      "type": "spacing",
+      "logprob": -0.000009536697689327411
+    },
+    {
+      "text": "believed",
+      "start": 22.44,
+      "end": 22.88,
+      "type": "word",
+      "logprob": -0.000009536697689327411
+    },
+    {
+      "text": " ",
+      "start": 22.88,
+      "end": 22.96,
+      "type": "spacing",
+      "logprob": -0.000009179073458653875
+    },
+    {
+      "text": "something",
+      "start": 22.96,
+      "end": 23.34,
+      "type": "word",
+      "logprob": -0.000009179073458653875
+    },
+    {
+      "text": " ",
+      "start": 23.34,
+      "end": 23.42,
+      "type": "spacing",
+      "logprob": -0.00004827859811484814
+    },
+    {
+      "text": "extraordinary.",
+      "start": 23.42,
+      "end": 24.38,
+      "type": "word",
+      "logprob": -0.014943396389883543
+    },
+    {
+      "text": " ",
+      "start": 24.38,
+      "end": 24.38,
+      "type": "spacing",
+      "logprob": -0.0000069141146923357155
+    },
+    {
+      "text": "What",
+      "start": 25,
+      "end": 25.12,
+      "type": "word",
+      "logprob": -0.0000069141146923357155
+    },
+    {
+      "text": " ",
+      "start": 25.12,
+      "end": 25.18,
+      "type": "spacing",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": "if",
+      "start": 25.18,
+      "end": 25.28,
+      "type": "word",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": " ",
+      "start": 25.28,
+      "end": 25.32,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 25.32,
+      "end": 25.44,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 25.44,
+      "end": 25.54,
+      "type": "spacing",
+      "logprob": -0.000015735502529423684
+    },
+    {
+      "text": "human",
+      "start": 25.54,
+      "end": 25.88,
+      "type": "word",
+      "logprob": -0.000015735502529423684
+    },
+    {
+      "text": " ",
+      "start": 25.88,
+      "end": 25.96,
+      "type": "spacing",
+      "logprob": -0.000029801878554280847
+    },
+    {
+      "text": "voice",
+      "start": 25.96,
+      "end": 26.2,
+      "type": "word",
+      "logprob": -0.000029801878554280847
+    },
+    {
+      "text": " ",
+      "start": 26.2,
+      "end": 26.26,
+      "type": "spacing",
+      "logprob": -0.0000029802276912960224
+    },
+    {
+      "text": "itself",
+      "start": 26.26,
+      "end": 27.02,
+      "type": "word",
+      "logprob": -0.0000029802276912960224
+    },
+    {
+      "text": " ",
+      "start": 27.02,
+      "end": 27.06,
+      "type": "spacing",
+      "logprob": -0.000007033323527139146
+    },
+    {
+      "text": "could",
+      "start": 27.06,
+      "end": 27.22,
+      "type": "word",
+      "logprob": -0.000007033323527139146
+    },
+    {
+      "text": " ",
+      "start": 27.22,
+      "end": 27.3,
+      "type": "spacing",
+      "logprob": -0.00003099393507000059
+    },
+    {
+      "text": "travel",
+      "start": 27.3,
+      "end": 27.64,
+      "type": "word",
+      "logprob": -0.00003099393507000059
+    },
+    {
+      "text": " ",
+      "start": 27.64,
+      "end": 27.68,
+      "type": "spacing",
+      "logprob": -0.00001764281842042692
+    },
+    {
+      "text": "through",
+      "start": 27.68,
+      "end": 27.88,
+      "type": "word",
+      "logprob": -0.00001764281842042692
+    },
+    {
+      "text": " ",
+      "start": 27.88,
+      "end": 27.94,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 27.94,
+      "end": 28.02,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 28.02,
+      "end": 28.1,
+      "type": "spacing",
+      "logprob": -0.000021219027985353023
+    },
+    {
+      "text": "wire?",
+      "start": 28.1,
+      "end": 28.5,
+      "type": "word",
+      "logprob": -0.000021886584727326407
+    },
+    {
+      "text": " ",
+      "start": 28.5,
+      "end": 28.5,
+      "type": "spacing",
+      "logprob": -0.000002145764938177308
+    },
+    {
+      "text": "The",
+      "start": 29.14,
+      "end": 29.22,
+      "type": "word",
+      "logprob": -0.000002145764938177308
+    },
+    {
+      "text": " ",
+      "start": 29.22,
+      "end": 29.32,
+      "type": "spacing",
+      "logprob": -0.000005960446742392378
+    },
+    {
+      "text": "idea",
+      "start": 29.32,
+      "end": 29.7,
+      "type": "word",
+      "logprob": -0.000005960446742392378
+    },
+    {
+      "text": " ",
+      "start": 29.7,
+      "end": 29.82,
+      "type": "spacing",
+      "logprob": -0.00001537788011773955
+    },
+    {
+      "text": "sounded",
+      "start": 29.82,
+      "end": 30.12,
+      "type": "word",
+      "logprob": -0.00001537788011773955
+    },
+    {
+      "text": " ",
+      "start": 30.12,
+      "end": 30.18,
+      "type": "spacing",
+      "logprob": -0.00015627116954419762
+    },
+    {
+      "text": "unrealistic.",
+      "start": 30.18,
+      "end": 31,
+      "type": "word",
+      "logprob": -0.00014573206196170455
+    },
+    {
+      "text": " ",
+      "start": 31,
+      "end": 31.5,
+      "type": "spacing",
+      "logprob": -0.00024291902082040906
+    },
+    {
+      "text": "Turning",
+      "start": 31.5,
+      "end": 31.86,
+      "type": "word",
+      "logprob": -0.00024291902082040906
+    },
+    {
+      "text": " ",
+      "start": 31.86,
+      "end": 31.98,
+      "type": "spacing",
+      "logprob": -0.0000069141146923357155
+    },
+    {
+      "text": "sound",
+      "start": 31.98,
+      "end": 32.36,
+      "type": "word",
+      "logprob": -0.0000069141146923357155
+    },
+    {
+      "text": " ",
+      "start": 32.36,
+      "end": 32.42,
+      "type": "spacing",
+      "logprob": -0.0000019073468138230965
+    },
+    {
+      "text": "into",
+      "start": 32.42,
+      "end": 32.6,
+      "type": "word",
+      "logprob": -0.0000019073468138230965
+    },
+    {
+      "text": " ",
+      "start": 32.6,
+      "end": 32.68,
+      "type": "spacing",
+      "logprob": -0.0001161031104857102
+    },
+    {
+      "text": "electrical",
+      "start": 32.68,
+      "end": 33.14,
+      "type": "word",
+      "logprob": -0.0001161031104857102
+    },
+    {
+      "text": " ",
+      "start": 33.14,
+      "end": 33.28,
+      "type": "spacing",
+      "logprob": -0.000019550132492440753
+    },
+    {
+      "text": "signals",
+      "start": 33.28,
+      "end": 33.7,
+      "type": "word",
+      "logprob": -0.000019550132492440753
+    },
+    {
+      "text": " ",
+      "start": 33.7,
+      "end": 33.76,
+      "type": "spacing",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": "was",
+      "start": 33.76,
+      "end": 33.86,
+      "type": "word",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": " ",
+      "start": 33.86,
+      "end": 33.9,
+      "type": "spacing",
+      "logprob": -0.00001680836794548668
+    },
+    {
+      "text": "incredibly",
+      "start": 33.9,
+      "end": 34.6,
+      "type": "word",
+      "logprob": -0.00001680836794548668
+    },
+    {
+      "text": " ",
+      "start": 34.6,
+      "end": 34.64,
+      "type": "spacing",
+      "logprob": -0.00008797258487902582
+    },
+    {
+      "text": "difficult.",
+      "start": 34.64,
+      "end": 35.14,
+      "type": "word",
+      "logprob": -0.018055243286653422
+    },
+    {
+      "text": " ",
+      "start": 35.14,
+      "end": 35.14,
+      "type": "spacing",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": "But",
+      "start": 35.64,
+      "end": 35.74,
+      "type": "word",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": " ",
+      "start": 35.74,
+      "end": 35.82,
+      "type": "spacing",
+      "logprob": -0.000012993727978027891
+    },
+    {
+      "text": "after",
+      "start": 35.82,
+      "end": 36.08,
+      "type": "word",
+      "logprob": -0.000012993727978027891
+    },
+    {
+      "text": " ",
+      "start": 36.08,
+      "end": 36.18,
+      "type": "spacing",
+      "logprob": -0.00004017272294731811
+    },
+    {
+      "text": "countless",
+      "start": 36.18,
+      "end": 36.58,
+      "type": "word",
+      "logprob": -0.00004017272294731811
+    },
+    {
+      "text": " ",
+      "start": 36.58,
+      "end": 36.64,
+      "type": "spacing",
+      "logprob": -0.00011836781777674332
+    },
+    {
+      "text": "experiments,",
+      "start": 36.64,
+      "end": 37.32,
+      "type": "word",
+      "logprob": -0.00010854356938239107
+    },
+    {
+      "text": " ",
+      "start": 37.32,
+      "end": 37.66,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "a",
+      "start": 37.66,
+      "end": 37.78,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 37.78,
+      "end": 37.84,
+      "type": "spacing",
+      "logprob": -0.00001585470999998506
+    },
+    {
+      "text": "breakthrough",
+      "start": 37.84,
+      "end": 38.42,
+      "type": "word",
+      "logprob": -0.00001585470999998506
+    },
+    {
+      "text": " ",
+      "start": 38.42,
+      "end": 38.52,
+      "type": "spacing",
+      "logprob": -0.000011086402082582936
+    },
+    {
+      "text": "finally",
+      "start": 38.52,
+      "end": 38.9,
+      "type": "word",
+      "logprob": -0.000011086402082582936
+    },
+    {
+      "text": " ",
+      "start": 38.9,
+      "end": 38.98,
+      "type": "spacing",
+      "logprob": -0.000004410734163684538
+    },
+    {
+      "text": "happened.",
+      "start": 38.98,
+      "end": 39.4,
+      "type": "word",
+      "logprob": -0.000004291525328881107
+    },
+    {
+      "text": " ",
+      "start": 39.4,
+      "end": 39.4,
+      "type": "spacing",
+      "logprob": -0.000009417489309271332
+    },
+    {
+      "text": "Then",
+      "start": 40.06,
+      "end": 40.34,
+      "type": "word",
+      "logprob": -0.000009417489309271332
+    },
+    {
+      "text": " ",
+      "start": 40.34,
+      "end": 40.42,
+      "type": "spacing",
+      "logprob": -0.000028967437174287625
+    },
+    {
+      "text": "came",
+      "start": 40.42,
+      "end": 40.58,
+      "type": "word",
+      "logprob": -0.000028967437174287625
+    },
+    {
+      "text": " ",
+      "start": 40.58,
+      "end": 40.64,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 40.64,
+      "end": 40.7,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 40.7,
+      "end": 40.78,
+      "type": "spacing",
+      "logprob": -0.000027179348762729205
+    },
+    {
+      "text": "moment",
+      "start": 40.78,
+      "end": 41.12,
+      "type": "word",
+      "logprob": -0.000027179348762729205
+    },
+    {
+      "text": " ",
+      "start": 41.12,
+      "end": 41.18,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": "that",
+      "start": 41.18,
+      "end": 41.3,
+      "type": "word",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": " ",
+      "start": 41.3,
+      "end": 41.34,
+      "type": "spacing",
+      "logprob": -0.000005722029527532868
+    },
+    {
+      "text": "would",
+      "start": 41.34,
+      "end": 41.52,
+      "type": "word",
+      "logprob": -0.000005722029527532868
+    },
+    {
+      "text": " ",
+      "start": 41.52,
+      "end": 41.62,
+      "type": "spacing",
+      "logprob": -0.000014066597032069694
+    },
+    {
+      "text": "change",
+      "start": 41.62,
+      "end": 42.02,
+      "type": "word",
+      "logprob": -0.000014066597032069694
+    },
+    {
+      "text": " ",
+      "start": 42.02,
+      "end": 42.1,
+      "type": "spacing",
+      "logprob": -0.0000834430247778073
+    },
+    {
+      "text": "history.",
+      "start": 42.1,
+      "end": 42.6,
+      "type": "word",
+      "logprob": -0.00020551802117552143
+    },
+    {
+      "text": " ",
+      "start": 42.6,
+      "end": 42.6,
+      "type": "spacing",
+      "logprob": -0.0000032186455882765586
+    },
+    {
+      "text": "A",
+      "start": 43.18,
+      "end": 43.26,
+      "type": "word",
+      "logprob": -0.0000032186455882765586
+    },
+    {
+      "text": " ",
+      "start": 43.26,
+      "end": 43.36,
+      "type": "spacing",
+      "logprob": -0.00007223821739898995
+    },
+    {
+      "text": "simple",
+      "start": 43.36,
+      "end": 43.7,
+      "type": "word",
+      "logprob": -0.00007223821739898995
+    },
+    {
+      "text": " ",
+      "start": 43.7,
+      "end": 43.78,
+      "type": "spacing",
+      "logprob": -0.00007593343616463244
+    },
+    {
+      "text": "message",
+      "start": 43.78,
+      "end": 44.24,
+      "type": "word",
+      "logprob": -0.00007593343616463244
+    },
+    {
+      "text": " ",
+      "start": 44.24,
+      "end": 44.32,
+      "type": "spacing",
+      "logprob": -0.00007045020902296528
+    },
+    {
+      "text": "traveled",
+      "start": 44.32,
+      "end": 44.72,
+      "type": "word",
+      "logprob": -0.00007045020902296528
+    },
+    {
+      "text": " ",
+      "start": 44.72,
+      "end": 44.76,
+      "type": "spacing",
+      "logprob": -0.000018715683836489916
+    },
+    {
+      "text": "through",
+      "start": 44.76,
+      "end": 44.98,
+      "type": "word",
+      "logprob": -0.000018715683836489916
+    },
+    {
+      "text": " ",
+      "start": 44.98,
+      "end": 45.04,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 45.04,
+      "end": 45.1,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 45.1,
+      "end": 45.18,
+      "type": "spacing",
+      "logprob": -0.000015735502529423684
+    },
+    {
+      "text": "wire,",
+      "start": 45.18,
+      "end": 45.54,
+      "type": "word",
+      "logprob": -0.0032206545525696128
+    },
+    {
+      "text": " ",
+      "start": 45.54,
+      "end": 45.54,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": "and",
+      "start": 46.16,
+      "end": 46.24,
+      "type": "word",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": " ",
+      "start": 46.24,
+      "end": 46.3,
+      "type": "spacing",
+      "logprob": -0.000014305012882687151
+    },
+    {
+      "text": "another",
+      "start": 46.32,
+      "end": 46.68,
+      "type": "word",
+      "logprob": -0.000014305012882687151
+    },
+    {
+      "text": " ",
+      "start": 46.68,
+      "end": 46.74,
+      "type": "spacing",
+      "logprob": -0.0000066756979322235566
+    },
+    {
+      "text": "person",
+      "start": 46.74,
+      "end": 47.08,
+      "type": "word",
+      "logprob": -0.0000066756979322235566
+    },
+    {
+      "text": " ",
+      "start": 47.08,
+      "end": 47.14,
+      "type": "spacing",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": "heard",
+      "start": 47.14,
+      "end": 47.3,
+      "type": "word",
+      "logprob": -0.000003933898824470816
+    },
+    {
+      "text": " ",
+      "start": 47.3,
+      "end": 47.34,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "it",
+      "start": 47.34,
+      "end": 47.44,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 47.44,
+      "end": 47.48,
+      "type": "spacing",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": "from",
+      "start": 47.48,
+      "end": 47.64,
+      "type": "word",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": " ",
+      "start": 47.64,
+      "end": 47.7,
+      "type": "spacing",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": "somewhere",
+      "start": 47.7,
+      "end": 48.04,
+      "type": "word",
+      "logprob": -0.0000034570634852570947
+    },
+    {
+      "text": " ",
+      "start": 48.04,
+      "end": 48.12,
+      "type": "spacing",
+      "logprob": -0.0000010728830375228426
+    },
+    {
+      "text": "else.",
+      "start": 48.12,
+      "end": 48.44,
+      "type": "word",
+      "logprob": -0.0000013828266219206852
+    },
+    {
+      "text": " ",
+      "start": 48.44,
+      "end": 48.44,
+      "type": "spacing",
+      "logprob": -0.0000015497195136049413
+    },
+    {
+      "text": "The",
+      "start": 49.04,
+      "end": 49.12,
+      "type": "word",
+      "logprob": -0.0000015497195136049413
+    },
+    {
+      "text": " ",
+      "start": 49.12,
+      "end": 49.16,
+      "type": "spacing",
+      "logprob": -0.00014006110723130405
+    },
+    {
+      "text": "inventor",
+      "start": 49.16,
+      "end": 49.86,
+      "type": "word",
+      "logprob": -0.00014006110723130405
+    },
+    {
+      "text": " ",
+      "start": 49.86,
+      "end": 49.92,
+      "type": "spacing",
+      "logprob": -0.000003099436753473128
+    },
+    {
+      "text": "was",
+      "start": 49.92,
+      "end": 50.12,
+      "type": "word",
+      "logprob": -0.000003099436753473128
+    },
+    {
+      "text": " ",
+      "start": 50.12,
+      "end": 50.22,
+      "type": "spacing",
+      "logprob": -0.00023278864682652056
+    },
+    {
+      "text": "Alexander",
+      "start": 50.22,
+      "end": 50.8,
+      "type": "word",
+      "logprob": -0.00023278864682652056
+    },
+    {
+      "text": " ",
+      "start": 50.8,
+      "end": 50.94,
+      "type": "spacing",
+      "logprob": -0.0002489972102921456
+    },
+    {
+      "text": "Graham",
+      "start": 50.94,
+      "end": 51.26,
+      "type": "word",
+      "logprob": -0.0002489972102921456
+    },
+    {
+      "text": " ",
+      "start": 51.26,
+      "end": 51.38,
+      "type": "spacing",
+      "logprob": -0.00007331102824537084
+    },
+    {
+      "text": "Bell,",
+      "start": 51.38,
+      "end": 51.68,
+      "type": "word",
+      "logprob": -0.0007174812664743513
+    },
+    {
+      "text": " ",
+      "start": 51.68,
+      "end": 51.68,
+      "type": "spacing",
+      "logprob": -5.960462772236497e-7
+    },
+    {
+      "text": "and",
+      "start": 52.18,
+      "end": 52.28,
+      "type": "word",
+      "logprob": -5.960462772236497e-7
+    },
+    {
+      "text": " ",
+      "start": 52.28,
+      "end": 52.3,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "the",
+      "start": 52.3,
+      "end": 52.38,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 52.38,
+      "end": 52.44,
+      "type": "spacing",
+      "logprob": -0.00018249277491122484
+    },
+    {
+      "text": "invention",
+      "start": 52.44,
+      "end": 53.26,
+      "type": "word",
+      "logprob": -0.00018249277491122484
+    },
+    {
+      "text": " ",
+      "start": 53.26,
+      "end": 53.34,
+      "type": "spacing",
+      "logprob": -0.0000040531076592742465
+    },
+    {
+      "text": "was",
+      "start": 53.34,
+      "end": 53.46,
+      "type": "word",
+      "logprob": -0.0000040531076592742465
+    },
+    {
+      "text": " ",
+      "start": 53.46,
+      "end": 53.52,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": "the",
+      "start": 53.52,
+      "end": 53.62,
+      "type": "word",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": " ",
+      "start": 53.62,
+      "end": 53.7,
+      "type": "spacing",
+      "logprob": -0.00029404606902971864
+    },
+    {
+      "text": "telephone.",
+      "start": 53.7,
+      "end": 54.3,
+      "type": "word",
+      "logprob": -0.00026479643407810726
+    },
+    {
+      "text": " ",
+      "start": 54.3,
+      "end": 54.3,
+      "type": "spacing",
+      "logprob": -0.000002145764938177308
+    },
+    {
+      "text": "In",
+      "start": 54.9,
+      "end": 54.98,
+      "type": "word",
+      "logprob": -0.000002145764938177308
+    },
+    {
+      "text": " ",
+      "start": 54.98,
+      "end": 55.04,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-7
+    },
+    {
+      "text": "1876,",
+      "start": 55.04,
+      "end": 56.26,
+      "type": "word",
+      "logprob": -0.000004243838793627219
+    },
+    {
+      "text": " ",
+      "start": 56.26,
+      "end": 56.56,
+      "type": "spacing",
+      "logprob": -0.000013351351299206726
+    },
+    {
+      "text": "his",
+      "start": 56.56,
+      "end": 56.76,
+      "type": "word",
+      "logprob": -0.000013351351299206726
+    },
+    {
+      "text": " ",
+      "start": 56.76,
+      "end": 56.86,
+      "type": "spacing",
+      "logprob": -0.00006210611172718927
+    },
+    {
+      "text": "famous",
+      "start": 56.86,
+      "end": 57.16,
+      "type": "word",
+      "logprob": -0.00006210611172718927
+    },
+    {
+      "text": " ",
+      "start": 57.16,
+      "end": 57.22,
+      "type": "spacing",
+      "logprob": -0.00009417090768693015
+    },
+    {
+      "text": "experiment",
+      "start": 57.22,
+      "end": 57.86,
+      "type": "word",
+      "logprob": -0.00009417090768693015
+    },
+    {
+      "text": " ",
+      "start": 57.86,
+      "end": 57.92,
+      "type": "spacing",
+      "logprob": -0.000010847986231965479
+    },
+    {
+      "text": "helped",
+      "start": 57.92,
+      "end": 58.18,
+      "type": "word",
+      "logprob": -0.000010847986231965479
+    },
+    {
+      "text": " ",
+      "start": 58.18,
+      "end": 58.24,
+      "type": "spacing",
+      "logprob": -0.00003397406908334233
+    },
+    {
+      "text": "launch",
+      "start": 58.24,
+      "end": 58.48,
+      "type": "word",
+      "logprob": -0.00003397406908334233
+    },
+    {
+      "text": " ",
+      "start": 58.48,
+      "end": 58.54,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "a",
+      "start": 58.56,
+      "end": 58.66,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 58.66,
+      "end": 58.72,
+      "type": "spacing",
+      "logprob": -0.00015245705435518175
+    },
+    {
+      "text": "revolution",
+      "start": 58.72,
+      "end": 59.36,
+      "type": "word",
+      "logprob": -0.00015245705435518175
+    },
+    {
+      "text": " ",
+      "start": 59.36,
+      "end": 59.4,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "in",
+      "start": 59.4,
+      "end": 59.5,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 59.5,
+      "end": 59.54,
+      "type": "spacing",
+      "logprob": -0.00026008085114881396
+    },
+    {
+      "text": "communication.",
+      "start": 59.54,
+      "end": 60.32,
+      "type": "word",
+      "logprob": -0.0002417590955181887
+    },
+    {
+      "text": " ",
+      "start": 60.32,
+      "end": 60.32,
+      "type": "spacing",
+      "logprob": -0.00005364274329622276
+    },
+    {
+      "text": "Today,",
+      "start": 60.86,
+      "end": 61.24,
+      "type": "word",
+      "logprob": -0.00004943085423292359
+    },
+    {
+      "text": " ",
+      "start": 61.24,
+      "end": 61.6,
+      "type": "spacing",
+      "logprob": -0.0000029802276912960224
+    },
+    {
+      "text": "we",
+      "start": 61.6,
+      "end": 61.74,
+      "type": "word",
+      "logprob": -0.0000029802276912960224
+    },
+    {
+      "text": " ",
+      "start": 61.74,
+      "end": 61.82,
+      "type": "spacing",
+      "logprob": -0.00003540453326422721
+    },
+    {
+      "text": "carry",
+      "start": 61.82,
+      "end": 62.12,
+      "type": "word",
+      "logprob": -0.00003540453326422721
+    },
+    {
+      "text": " ",
+      "start": 62.12,
+      "end": 62.18,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-7
+    },
+    {
+      "text": "that",
+      "start": 62.18,
+      "end": 62.32,
+      "type": "word",
+      "logprob": -3.576278118089249e-7
+    },
+    {
+      "text": " ",
+      "start": 62.32,
+      "end": 62.38,
+      "type": "spacing",
+      "logprob": -0.00010334911348763853
+    },
+    {
+      "text": "revolution",
+      "start": 62.38,
+      "end": 62.88,
+      "type": "word",
+      "logprob": -0.00010334911348763853
+    },
+    {
+      "text": " ",
+      "start": 62.88,
+      "end": 62.94,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": "in",
+      "start": 62.94,
+      "end": 63.02,
+      "type": "word",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": " ",
+      "start": 63.02,
+      "end": 63.06,
+      "type": "spacing",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": "our",
+      "start": 63.06,
+      "end": 63.18,
+      "type": "word",
+      "logprob": -0.0000014305104514278355
+    },
+    {
+      "text": " ",
+      "start": 63.18,
+      "end": 63.24,
+      "type": "spacing",
+      "logprob": -0.00002539125671319198
+    },
+    {
+      "text": "pockets.",
+      "start": 63.24,
+      "end": 63.7,
+      "type": "word",
+      "logprob": -0.00002245576797577087
+    },
+    {
+      "text": " ",
+      "start": 63.7,
+      "end": 63.7,
+      "type": "spacing",
+      "logprob": -0.00003480850500636734
+    },
+    {
+      "text": "Sometimes,",
+      "start": 64.42,
+      "end": 65.019,
+      "type": "word",
+      "logprob": -0.03487642352738476
+    },
+    {
+      "text": " ",
+      "start": 65.019,
+      "end": 65.319,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": "the",
+      "start": 65.319,
+      "end": 65.4,
+      "type": "word",
+      "logprob": -2.3841855067985307e-7
+    },
+    {
+      "text": " ",
+      "start": 65.4,
+      "end": 65.54,
+      "type": "spacing",
+      "logprob": -0.0000066756979322235566
+    },
+    {
+      "text": "biggest",
+      "start": 65.54,
+      "end": 65.88,
+      "type": "word",
+      "logprob": -0.0000066756979322235566
+    },
+    {
+      "text": " ",
+      "start": 65.88,
+      "end": 65.96,
+      "type": "spacing",
+      "logprob": -0.00001585470999998506
+    },
+    {
+      "text": "changes",
+      "start": 65.96,
+      "end": 66.4,
+      "type": "word",
+      "logprob": -0.00001585470999998506
+    },
+    {
+      "text": " ",
+      "start": 66.4,
+      "end": 66.44,
+      "type": "spacing",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": "begin",
+      "start": 66.44,
+      "end": 66.8,
+      "type": "word",
+      "logprob": -0.000004887569048150908
+    },
+    {
+      "text": " ",
+      "start": 66.8,
+      "end": 66.86,
+      "type": "spacing",
+      "logprob": -0.0000010728830375228426
+    },
+    {
+      "text": "with",
+      "start": 66.86,
+      "end": 66.96,
+      "type": "word",
+      "logprob": -0.0000010728830375228426
+    },
+    {
+      "text": " ",
+      "start": 66.96,
+      "end": 67.02,
+      "type": "spacing",
+      "logprob": 0
+    },
+    {
+      "text": "a",
+      "start": 67.02,
+      "end": 67.08,
+      "type": "word",
+      "logprob": 0
+    },
+    {
+      "text": " ",
+      "start": 67.08,
+      "end": 67.14,
+      "type": "spacing",
+      "logprob": -0.00004458328112377785
+    },
+    {
+      "text": "voice",
+      "start": 67.14,
+      "end": 67.66,
+      "type": "word",
+      "logprob": -0.00004458328112377785
+    },
+    {
+      "text": " ",
+      "start": 67.66,
+      "end": 67.72,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": "that",
+      "start": 67.72,
+      "end": 67.84,
+      "type": "word",
+      "logprob": -7.152555099310121e-7
+    },
+    {
+      "text": " ",
+      "start": 67.84,
+      "end": 67.88,
+      "type": "spacing",
+      "logprob": -0.00006031808152329177
+    },
+    {
+      "text": "refuses",
+      "start": 67.88,
+      "end": 68.58,
+      "type": "word",
+      "logprob": -0.00006031808152329177
+    },
+    {
+      "text": " ",
+      "start": 68.58,
+      "end": 68.64,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": "to",
+      "start": 68.64,
+      "end": 68.74,
+      "type": "word",
+      "logprob": -1.1920928244535389e-7
+    },
+    {
+      "text": " ",
+      "start": 68.74,
+      "end": 68.82,
+      "type": "spacing",
+      "logprob": -0.000027656173188006505
+    },
+    {
+      "text": "stay",
+      "start": 68.82,
+      "end": 69.06,
+      "type": "word",
+      "logprob": -0.000027656173188006505
+    },
+    {
+      "text": " ",
+      "start": 69.06,
+      "end": 69.14,
+      "type": "spacing",
+      "logprob": -0.000028013790142722428
+    },
+    {
+      "text": "silent.",
+      "start": 69.14,
+      "end": 69.6,
+      "type": "word",
+      "logprob": -0.000028763082809746265
+    }
+  ],
+  "transcription_id": "72ck0ABJnIqnoAVhN4ju",
+  "audio_duration_secs": 69.7991875
+}

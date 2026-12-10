@@ -1,0 +1,119 @@
+1
+00:00:00,120 --> 00:00:02,530
+Imagine asking a machine a question...
+
+2
+00:00:02,800 --> 00:00:05,830
+and getting an answer that sounds like it came from a human.
+
+3
+00:00:06,340 --> 00:00:09,470
+It can write, create images, solve problems,
+
+4
+00:00:09,680 --> 00:00:11,570
+and even help build software.
+
+5
+00:00:12,100 --> 00:00:14,670
+But this technology didn't appear overnight.
+
+6
+00:00:15,200 --> 00:00:17,690
+Long before smartphones and chatbots,
+
+7
+00:00:18,040 --> 00:00:21,850
+scientists were already asking one impossible question:
+
+8
+00:00:22,380 --> 00:00:24,690
+Could machines ever learn to think?
+
+9
+00:00:25,500 --> 00:00:28,750
+In the 1950s, researchers began exploring
+
+10
+00:00:28,640 --> 00:00:32,250
+whether computers could imitate aspects of human intelligence.
+
+11
+00:00:32,800 --> 00:00:35,330
+They wanted machines that could solve problems,
+
+12
+00:00:35,480 --> 00:00:37,630
+recognize patterns, and learn.
+
+13
+00:00:38,180 --> 00:00:39,770
+But progress wasn't easy.
+
+14
+00:00:40,120 --> 00:00:42,810
+Computers were limited, data was scarce,
+
+15
+00:00:43,060 --> 00:00:46,410
+and early promises proved harder to achieve than expected.
+
+16
+00:00:46,860 --> 00:00:49,730
+For decades, the dream faced setbacks.
+
+17
+00:00:50,520 --> 00:00:53,090
+Then computers became more powerful.
+
+18
+00:00:53,520 --> 00:00:55,730
+Massive amounts of data became available,
+
+19
+00:00:56,000 --> 00:00:58,310
+and a new generation of learning systems
+
+20
+00:00:58,200 --> 00:01:00,750
+began transforming what machines could do.
+
+21
+00:01:01,260 --> 00:01:04,110
+They were no longer just following simple instructions.
+
+22
+00:01:04,440 --> 00:01:07,010
+They were learning patterns from information.
+
+23
+00:01:07,580 --> 00:01:10,730
+This technology is called Artificial Intelligence.
+
+24
+00:01:11,200 --> 00:01:14,990
+And one of its most remarkable developments is generative AI,
+
+25
+00:01:15,200 --> 00:01:18,730
+which can create text, images, audio, and more.
+
+26
+00:01:19,340 --> 00:01:23,230
+In 2022, ChatGPT brought this technology
+
+27
+00:01:23,140 --> 00:01:25,970
+into the hands of millions of everyday users.
+
+28
+00:01:26,500 --> 00:01:29,990
+Today, we're not just using computers to find information.
+
+29
+00:01:30,320 --> 00:01:33,510
+We're interacting with systems that can help us create it.
+
+30
+00:01:33,940 --> 00:01:36,130
+And this may only be the beginning.

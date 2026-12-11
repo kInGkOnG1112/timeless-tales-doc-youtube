@@ -25,7 +25,7 @@ for (const frame of frames) {
     continue;
   }
   const output = path.join(dir, `f${String(frame).padStart(4, '0')}.jpg`);
-  await renderStill({serveUrl, composition: comp, frame, output, imageFormat: 'jpeg', jpegQuality: 80, scale});
+  await renderStill({serveUrl, composition: comp, frame, output, imageFormat: 'jpeg', jpegQuality: 80, scale, chromiumOptions: {gl: 'angle'}});
   console.log('ok', frame);
 }
 console.log(`Stills in ${path.relative(ROOT, dir)} — npm run sheet -- ${S.slug}`);

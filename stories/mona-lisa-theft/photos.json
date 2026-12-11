@@ -1,0 +1,52 @@
+[
+  {
+    "title": "File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+    "out": "mona-lisa.jpg",
+    "what": "Leonardo da Vinci, Mona Lisa (c. 1503-1519), Louvre. Texture of the 3D painting."
+  },
+  {
+    "title": "File:Mona Lisa stolen-1911.jpg",
+    "out": "empty-wall-1911.jpg",
+    "what": "The empty wall in the Salon Carre with the four hooks, photographed after the theft, 1911."
+  },
+  {
+    "title": "File:Excelsior - Vincenzo Peruggia - Vol de La Joconde - Mona Lisa.jpg",
+    "out": "excelsior-peruggia.jpg",
+    "what": "Excelsior front page on Vincenzo Peruggia and the theft of La Joconde, December 1913."
+  },
+  {
+    "title": "File:Excelsior, journal illustré quotidien, La Joconde est Revenue, 1 January 1914.jpg",
+    "out": "excelsior-1914.jpg",
+    "what": "Excelsior front page, 1 January 1914: \"La Joconde est revenue\"."
+  },
+  {
+    "title": "File:Vincenzo peruggia.jpg",
+    "out": "peruggia.jpg",
+    "what": "Vincenzo Peruggia, police identification photograph."
+  },
+  {
+    "title": "File:Portrait de Picasso, 1908.jpg",
+    "out": "picasso-1908.jpg",
+    "what": "Pablo Picasso, photographic portrait, 1908."
+  },
+  {
+    "title": "File:Baldassare Castiglione, by Raffaello Sanzio, from C2RMF retouched.jpg",
+    "out": "wall-raphael-castiglione.jpg",
+    "what": "Raphael, Portrait of Baldassare Castiglione (c. 1514-15), Louvre. Hung in the reconstructed gallery."
+  },
+  {
+    "title": "File:Le Concert champêtre, by Titian, from C2RMF retouched.jpg",
+    "out": "wall-titian-concert.jpg",
+    "what": "Titian, Le Concert champetre (c. 1509), Louvre. Hung in the reconstructed gallery."
+  },
+  {
+    "title": "File:Le Grand Saint Michel, by Raffaello Sanzio, from C2RMF retouched.jpg",
+    "out": "wall-raphael-michael.jpg",
+    "what": "Raphael, Saint Michael Vanquishing Satan (1518), Louvre. Hung in the reconstructed gallery."
+  },
+  {
+    "title": "File:Portrait d'une Femme à sa Toilette, by Titian, from C2RMF retouched.jpg",
+    "out": "wall-titian-toilette.jpg",
+    "what": "Titian, Woman with a Mirror (c. 1515), Louvre. Hung in the reconstructed gallery."
+  }
+]

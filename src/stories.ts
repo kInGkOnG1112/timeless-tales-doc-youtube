@@ -10,6 +10,7 @@ import {entry as search_engine_origin} from '../stories/search-engine-origin';
 import {entry as anesthesia_ether} from '../stories/anesthesia-ether';
 import {entry as voltaic_pile} from '../stories/voltaic-pile';
 import {entry as fosbury_flop} from '../stories/fosbury-flop';
+import {entry as mona_lisa_theft} from '../stories/mona-lisa-theft';
 // @new-story-import
 
 export const STORIES: StoryEntry[] = [
@@ -21,5 +22,6 @@ export const STORIES: StoryEntry[] = [
   anesthesia_ether,
   voltaic_pile,
   fosbury_flop,
+  mona_lisa_theft,
   // @new-story-entry
 ];

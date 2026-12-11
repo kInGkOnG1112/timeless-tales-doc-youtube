@@ -32,6 +32,8 @@ await renderMedia({
   audioCodec: 'aac',
   audioBitrate: '320k',
   outputLocation: mp4,
+  chromiumOptions: {gl: 'angle'},
+  concurrency: Number(process.env.RENDER_CONCURRENCY ?? 4),
   onProgress: ({progress}) => {
     const pct = Math.floor(progress * 100);
     if (pct >= last + 10) {
@@ -42,7 +44,7 @@ await renderMedia({
 });
 console.log('Video:', rel(mp4));
 
-await renderStill({serveUrl, composition: await selectComposition({serveUrl, id: S.thumbId}), output: thumb});
+await renderStill({serveUrl, composition: await selectComposition({serveUrl, id: S.thumbId}), output: thumb, chromiumOptions: {gl: 'angle'}});
 fs.mkdirSync(path.join(S.assets, 'thumbnails'), {recursive: true});
 fs.copyFileSync(thumb, path.join(S.assets, 'thumbnails', 'thumbnail.png'));
 console.log('Thumbnail:', rel(thumb));
@@ -52,7 +54,7 @@ console.log('YouTube thumbnail:', rel(ytThumb), `(${(fs.statSync(ytThumb).size /
 const extras = (await getCompositions(serveUrl)).filter((c) => c.id.endsWith('-' + S.slug) && c.id !== S.reelId && c.id !== S.thumbId);
 for (const c of extras) {
   const out = path.join(S.out, 'reference', c.id.slice(0, -(S.slug.length + 1)) + '.png');
-  await renderStill({serveUrl, composition: c, output: out});
+  await renderStill({serveUrl, composition: c, output: out, chromiumOptions: {gl: 'angle'}});
   console.log('Still:', rel(out));
 }
 

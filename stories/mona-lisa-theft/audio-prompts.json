@@ -1,0 +1,82 @@
+{
+  "sfx": [
+    {"id": "whoosh-1", "seconds": 1.5, "influence": 0.6, "text": "Deep cinematic whoosh transition, smooth air swish"},
+    {"id": "whoosh-2", "seconds": 1.2, "influence": 0.6, "text": "Fast airy cinematic swoosh with subtle shimmer tail"},
+    {"id": "impact-1", "seconds": 3, "influence": 0.6, "text": "Massive cinematic impact hit with deep boom and reverb tail"},
+    {"id": "impact-2", "seconds": 3, "influence": 0.6, "text": "Orchestral cinematic hit, low brass stab with deep boom"},
+    {"id": "sub-drop", "seconds": 3, "influence": 0.6, "text": "Cinematic sub bass drop"},
+    {"id": "shimmer", "seconds": 3, "influence": 0.6, "text": "Magical shimmer"},
+    {"id": "riser", "seconds": 6, "influence": 0.6, "text": "Tension riser"},
+    {"id": "heartbeat", "seconds": 4, "influence": 0.6, "text": "Heartbeat"},
+    {"id": "camera-flash", "seconds": 1.5, "influence": 0.6, "text": "Old magnesium camera flash pop"},
+    {"id": "whistle", "seconds": 2, "influence": 0.6, "text": "Police whistle"},
+    {"id": "typewriter", "seconds": 4, "influence": 0.6, "text": "Typewriter"},
+    {"id": "newspaper", "seconds": 2, "influence": 0.6, "text": "Newspaper"},
+    {"id": "click", "seconds": 1, "influence": 0.6, "text": "Click"},
+
+    {"id": "steps-hall", "seconds": 8, "influence": 0.7, "text": "Slow single man's leather shoe footsteps on a wooden parquet floor in a huge empty echoing museum gallery, reverberant, unhurried"},
+    {"id": "door-wood", "seconds": 3, "influence": 0.7, "text": "Heavy old wooden door slowly creaking open then closing with a soft latch click, large stone building"},
+    {"id": "frame-lift", "seconds": 3, "influence": 0.7, "text": "Heavy wooden picture frame lifted off iron wall hooks, wood creak, soft metallic scrape, quiet"},
+    {"id": "fabric", "seconds": 2, "influence": 0.7, "text": "Rustle of a heavy cotton work smock, cloth wrapped around a flat object, close and quiet"},
+    {"id": "key-lock", "seconds": 2.5, "influence": 0.7, "text": "Old iron key turning in a heavy lock, metallic clunk, small echo"},
+    {"id": "stamp", "seconds": 1.5, "influence": 0.7, "text": "Rubber stamp slammed onto paper on a wooden desk, a firm thud"},
+    {"id": "pin", "seconds": 1, "influence": 0.7, "text": "Push pin pressed into a cork board, small sharp tap"},
+    {"id": "trunk-open", "seconds": 3, "influence": 0.7, "text": "Old wooden travel trunk lid creaking open slowly, leather strap, hinges"},
+    {"id": "clock-tick", "seconds": 10, "influence": 0.7, "loop": true, "text": "Slow steady ticking of an old wall clock in a quiet room"},
+    {"id": "museum-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Quiet large museum gallery room tone, faint distant footsteps and soft murmurs, high ceiling reverb, calm"},
+    {"id": "night-museum", "seconds": 22, "influence": 0.5, "loop": true, "text": "Empty museum at night, deep quiet room tone, faint distant creaks, air, eerie stillness"},
+    {"id": "crowd-1911", "seconds": 22, "influence": 0.5, "loop": true, "text": "Crowd of people murmuring in a large museum gallery, footsteps on wood floor, indoor reverb, no music"},
+    {"id": "crowd-modern", "seconds": 22, "influence": 0.5, "loop": true, "text": "Dense modern tourist crowd in a museum hall, many voices in different languages, phone camera shutter clicks, busy"},
+    {"id": "press-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Early twentieth century rotary printing press running, rhythmic mechanical clatter, paper rolling, workshop"},
+    {"id": "street-1911", "seconds": 22, "influence": 0.5, "loop": true, "text": "Paris street in 1911, horse carriage hooves on cobblestones, distant old car horn, newsboys shouting faintly, crowd"},
+    {"id": "train-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Inside an old steam train carriage, rhythmic wheels clacking on rails, steady rumble"},
+    {"id": "police-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Busy 1911 police office, distant voices, papers shuffling, a typewriter in another room, footsteps"},
+    {"id": "room-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Small quiet apartment room, distant city outside the window, faint clock, very calm"},
+    {"id": "florence-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Italian city street at dusk in 1913, church bells far away, footsteps on stone, a few voices"},
+    {"id": "workshop-bed", "seconds": 22, "influence": 0.5, "loop": true, "text": "Small glazier's workshop, glass panes clinking softly, tools on a wooden bench, quiet"},
+    {"id": "glass-clink", "seconds": 2, "influence": 0.7, "text": "Pane of glass set down gently onto a wooden frame, clear clink"},
+    {"id": "knock", "seconds": 2, "influence": 0.7, "text": "Firm knocking on an old wooden apartment door, three knocks"},
+    {"id": "train-whistle", "seconds": 4, "influence": 0.7, "text": "Old steam locomotive whistle in the distance, station"},
+    {"id": "shutters-modern", "seconds": 4, "influence": 0.6, "text": "Many smartphone camera shutter clicks in a crowd, rapid"},
+    {"id": "gavel", "seconds": 2, "influence": 0.7, "text": "Judge's wooden gavel striking twice in a courtroom"},
+    {"id": "page-flip", "seconds": 2, "influence": 0.7, "text": "Calendar pages flipping rapidly"}
+  ],
+  "music": {
+    "global": ["cinematic documentary film score", "instrumental", "high quality orchestral recording", "subtle, leaves room for narration"],
+    "negative": ["vocals", "lyrics", "singing", "choir words", "edm drops", "loud drums throughout"],
+    "fallbackPrompt": "Instrumental cinematic historical mystery documentary score, orchestral, suspenseful with wry playful moments.",
+    "tracks": [
+      {
+        "id": "score-1",
+        "span": [0, 259.58],
+        "prompt": "Instrumental cinematic mystery score: low bass and ticking with suspenseful strings, then elegant classical piano, then dark investigative low strings, then a suspenseful pulsing heist cue that ends in silence.",
+        "sections": [
+          {"name": "The heist", "key": "heist", "styles": ["mysterious orchestral atmosphere", "low cinematic bass", "quiet ticking clock percussion", "suspenseful pizzicato strings", "slightly playful"]},
+          {"name": "Before the world knew her", "key": "before", "styles": ["soft classical chamber strings", "elegant", "subtle piano", "Belle Epoque Paris"]},
+          {"name": "The man who knew the museum", "key": "man", "styles": ["dark investigative music", "low strings", "subtle percussion", "brooding clarinet"]},
+          {"name": "The theft", "key": "theft", "styles": ["suspenseful cinematic pulses", "muted low strings ostinato", "sparse", "tense then very quiet"]}
+        ]
+      },
+      {
+        "id": "score-2",
+        "span": [259.58, 472.276],
+        "prompt": "Instrumental documentary score: mysterious discovery, then a fast-paced playful investigation with pizzicato and snare, then minimal piano that slowly builds.",
+        "sections": [
+          {"name": "The empty wall", "key": "wall", "styles": ["mysterious", "music box celesta", "soft strings", "wry curiosity"]},
+          {"name": "The investigation", "key": "investigation", "styles": ["fast-paced investigative music", "pizzicato strings", "light snare", "busy woodwinds", "playful tension"]},
+          {"name": "Two years of silence", "key": "silence", "styles": ["minimal solo piano", "slow atmospheric build", "melancholy", "soft strings rising at the end"]}
+        ]
+      },
+      {
+        "id": "score-3",
+        "span": [472.276, 659.43],
+        "prompt": "Instrumental documentary score: suspenseful orchestral build to a reveal, then a triumphant orchestral celebration, then emotional piano and strings with a slow fade.",
+        "sections": [
+          {"name": "Florence", "key": "florence", "styles": ["suspenseful orchestral buildup", "Italian mandolin colour", "tension", "warm reveal"]},
+          {"name": "The return", "key": "return", "styles": ["triumphant orchestral", "bright brass", "celebratory waltz feel", "grand"]},
+          {"name": "Legacy", "key": "legacy", "styles": ["emotional piano and strings", "reflective", "bittersweet", "slow cinematic fade to silence"]}
+        ]
+      }
+    ]
+  }
+}

@@ -14,6 +14,6 @@ fs.mkdirSync(dir, {recursive: true});
 const comps = (await getCompositions(serveUrl)).filter((c) => c.id.endsWith('-' + S.slug) && c.id !== S.reelId && (!filter || c.id.includes(filter)));
 for (const c of comps) {
   const out = path.join(dir, c.id.slice(0, -(S.slug.length + 1)) + '.png');
-  await renderStill({serveUrl, composition: c, output: out});
+  await renderStill({serveUrl, composition: c, output: out, chromiumOptions: {gl: 'angle'}});
   console.log('ok', path.relative(ROOT, out));
 }
